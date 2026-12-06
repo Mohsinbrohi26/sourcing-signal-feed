@@ -1,45 +1,45 @@
 {
- "asOf": "2026-12-06T02:30:00Z",
+ "asOf": "2026-12-06T18:50:58Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "US crude stocks keep rising",
-   "effect": "Fuel costs capped",
-   "source": "Reuters",
-   "date": "2026-12-03",
-   "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
+   "cause": "US crude stocks up a fourth week",
+   "effect": "Fuel costs may ease",
+   "source": "Dow Jones Newswires",
+   "date": "2026-12-04",
+   "url": "https://www.morningstar.com/news/dow-jones/20261204932/oil-prices-extend-losses-as-global-supply-concerns-ease"
   },
   {
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "RBA seen holding; dollar weak",
-   "effect": "Imports cost more",
-   "source": "Savings.com.au",
-   "date": "2026-12-04",
-   "url": "https://www.savings.com.au/news/rba-set-to-hold-cash-rate-after-year-of-five-hikes"
+   "cause": "Growth slows to 1.9% a year",
+   "effect": "Rate rise risk eases",
+   "source": "ABC",
+   "date": "2026-12-03",
+   "url": "https://www.abc.net.au/news/2026-12-03/gdp-growth-slows-but-provides-some-christmas-cheer/107452978"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Hormuz tanker attacks continue",
-   "effect": "Fuel, freight volatile",
-   "source": "Reuters",
-   "date": "2026-12-03",
-   "url": "https://political.org/2026/12/03/oil-edges-higher-after-sharp-drop-as-hormuz-tanker-attacks-collide-with-supply-glut-fears/"
+   "cause": "Hormuz ship attacks pass 150: IMO",
+   "effect": "Fuel, freight risk stays",
+   "source": "Al Jazeera",
+   "date": "2026-12-04",
+   "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Australia",
-   "cause": "Fuel imports up 30.8%",
-   "effect": "Transport costs up",
-   "source": "ABS",
-   "date": "2026-12-03",
-   "url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/latest-release"
+   "cause": "China still leads mineral refining",
+   "effect": "Supply risk for metals",
+   "source": "ABC",
+   "date": "2026-12-04",
+   "url": "https://www.abc.net.au/news/2026-12-04/australia-us-critical-minerals-deal-one-year-high-costs-funding/107349190"
   },
   {
    "force": "climate",
@@ -55,11 +55,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "Record barley; rain cut quality",
-   "effect": "Milling wheat tighter",
-   "source": "ABARES",
-   "date": "2026-12-01",
-   "url": "https://www.agriculture.gov.au/abares/research-topics/agricultural-outlook/australian-crop-report/december-2026"
+   "cause": "Rain stalls NSW, Vic harvest",
+   "effect": "Grain quality at risk",
+   "source": "Grain Central",
+   "date": "2026-12-03",
+   "url": "https://www.graincentral.com/markets/feedgrain-focus-storm-lotto-slows-harvest/"
   },
   {
    "force": "technology",
@@ -75,31 +75,31 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Cyber incidents up 20%",
-   "effect": "Check supplier systems",
-   "source": "ASD",
-   "date": "2026-10-27",
-   "url": "https://www.cyber.gov.au/sites/default/files/2026-10/Annual%20Cyber%20Threat%20Report%202025-26.pdf"
+   "cause": "Woolworths breach hits 14m records",
+   "effect": "Check supplier data safety",
+   "source": "Reuters",
+   "date": "2026-12-04",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "US tariffs on China, EU, 12 others",
-   "effect": "Watch Asian re-pricing",
-   "source": "SmartCompany",
-   "date": "2026-11-26",
-   "url": "https://www.smartcompany.com.au/economy/australia-escapes-trumps-new-tariffs-on-14-trade-partners/"
+   "cause": "US proposes excess-capacity tariffs",
+   "effect": "Watch Asian export prices",
+   "source": "USTR",
+   "date": "2026-12-02",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Australia",
-   "cause": "Gas reservation law passed",
-   "effect": "No relief before 2028",
-   "source": "OilPrice.com",
-   "date": "2026-11-27",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Australia-Passes-Landmark-Law-to-Reserve-Gas-for-Domestic-Consumers.html"
+   "cause": "EU trade deal set to pass Senate",
+   "effect": "EU tariffs on exports may go",
+   "source": "AAP via The New Daily",
+   "date": "2026-12-01",
+   "url": "https://thenewdaily.com.au/news/politics/australian-politics/2026/12/01/greens-eu-trade-deal"
   }
  ]
 }
