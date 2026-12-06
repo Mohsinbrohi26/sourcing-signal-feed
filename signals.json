@@ -1,0 +1,105 @@
+{
+ "asOf": "2026-12-06T02:30:00Z",
+ "items": [
+  {
+   "force": "economy",
+   "label": "The economy",
+   "place": "Global",
+   "cause": "US crude stocks keep rising",
+   "effect": "Fuel costs capped",
+   "source": "Reuters",
+   "date": "2026-12-03",
+   "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
+  },
+  {
+   "force": "economy",
+   "label": "The economy",
+   "place": "Australia",
+   "cause": "RBA seen holding; dollar weak",
+   "effect": "Imports cost more",
+   "source": "Savings.com.au",
+   "date": "2026-12-04",
+   "url": "https://www.savings.com.au/news/rba-set-to-hold-cash-rate-after-year-of-five-hikes"
+  },
+  {
+   "force": "geopolitics",
+   "label": "Geopolitics",
+   "place": "Global",
+   "cause": "Hormuz tanker attacks continue",
+   "effect": "Fuel, freight volatile",
+   "source": "Reuters",
+   "date": "2026-12-03",
+   "url": "https://political.org/2026/12/03/oil-edges-higher-after-sharp-drop-as-hormuz-tanker-attacks-collide-with-supply-glut-fears/"
+  },
+  {
+   "force": "geopolitics",
+   "label": "Geopolitics",
+   "place": "Australia",
+   "cause": "Fuel imports up 30.8%",
+   "effect": "Transport costs up",
+   "source": "ABS",
+   "date": "2026-12-03",
+   "url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/latest-release"
+  },
+  {
+   "force": "climate",
+   "label": "Climate change",
+   "place": "Global",
+   "cause": "Very strong El Niño building",
+   "effect": "Watch palm oil, sugar, rice",
+   "source": "NOAA",
+   "date": "2026-11-30",
+   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+  },
+  {
+   "force": "climate",
+   "label": "Climate change",
+   "place": "Australia",
+   "cause": "Record barley; rain cut quality",
+   "effect": "Milling wheat tighter",
+   "source": "ABARES",
+   "date": "2026-12-01",
+   "url": "https://www.agriculture.gov.au/abares/research-topics/agricultural-outlook/australian-crop-report/december-2026"
+  },
+  {
+   "force": "technology",
+   "label": "Technology and cyber risk",
+   "place": "Global",
+   "cause": "Retail ransomware at a record",
+   "effect": "Supplier outage risk",
+   "source": "Comparitech",
+   "date": "2026-12-03",
+   "url": "https://chainstoreage.com/retail-ransomware-attacks-set-new-record-november"
+  },
+  {
+   "force": "technology",
+   "label": "Technology and cyber risk",
+   "place": "Australia",
+   "cause": "Cyber incidents up 20%",
+   "effect": "Check supplier systems",
+   "source": "ASD",
+   "date": "2026-10-27",
+   "url": "https://www.cyber.gov.au/sites/default/files/2026-10/Annual%20Cyber%20Threat%20Report%202025-26.pdf"
+  },
+  {
+   "force": "regulations",
+   "label": "Regulations and trade",
+   "place": "Global",
+   "cause": "US tariffs on China, EU, 12 others",
+   "effect": "Watch Asian re-pricing",
+   "source": "SmartCompany",
+   "date": "2026-11-26",
+   "url": "https://www.smartcompany.com.au/economy/australia-escapes-trumps-new-tariffs-on-14-trade-partners/"
+  },
+  {
+   "force": "regulations",
+   "label": "Regulations and trade",
+   "place": "Australia",
+   "cause": "Gas reservation law passed",
+   "effect": "No relief before 2028",
+   "source": "OilPrice.com",
+   "date": "2026-11-27",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Australia-Passes-Landmark-Law-to-Reserve-Gas-for-Domestic-Consumers.html"
+  }
+ ]
+}
