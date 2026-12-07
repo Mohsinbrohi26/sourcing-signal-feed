@@ -1,35 +1,35 @@
 {
- "asOf": "2026-12-06T18:50:58Z",
+ "asOf": "2026-12-07T06:52:07Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "US crude stocks up a fourth week",
-   "effect": "Fuel costs may ease",
-   "source": "Dow Jones Newswires",
+   "cause": "World food prices fall 1.3%: FAO",
+   "effect": "Sugar, grain costs may ease",
+   "source": "FAO",
    "date": "2026-12-04",
-   "url": "https://www.morningstar.com/news/dow-jones/20261204932/oil-prices-extend-losses-as-global-supply-concerns-ease"
+   "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
   },
   {
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "Growth slows to 1.9% a year",
-   "effect": "Rate rise risk eases",
+   "cause": "Job ads fell 3.2% in November",
+   "effect": "Wage cost pressure may ease",
    "source": "ABC",
-   "date": "2026-12-03",
-   "url": "https://www.abc.net.au/news/2026-12-03/gdp-growth-slows-but-provides-some-christmas-cheer/107452978"
+   "date": "2026-12-07",
+   "url": "https://abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Hormuz ship attacks pass 150: IMO",
+   "cause": "Six tanker attacks reported off UAE",
    "effect": "Fuel, freight risk stays",
-   "source": "Al Jazeera",
-   "date": "2026-12-04",
-   "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
+   "source": "Reuters via Arab News",
+   "date": "2026-12-07",
+   "url": "https://www.arabnews.com/energy/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-3015509"
   },
   {
    "force": "geopolitics",
@@ -45,11 +45,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Global",
-   "cause": "Very strong El Niño building",
-   "effect": "Watch palm oil, sugar, rice",
-   "source": "NOAA",
-   "date": "2026-11-30",
-   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+   "cause": "El Niño strongest since 1950: WMO",
+   "effect": "Watch crop supply and prices",
+   "source": "Reuters via TimesLIVE",
+   "date": "2026-12-03",
+   "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-03-supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo/"
   },
   {
    "force": "climate",
@@ -65,21 +65,21 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "Retail ransomware at a record",
-   "effect": "Supplier outage risk",
-   "source": "Comparitech",
-   "date": "2026-12-03",
-   "url": "https://chainstoreage.com/retail-ransomware-attacks-set-new-record-november"
+   "cause": "Malware hits South African ports",
+   "effect": "Watch freight delays",
+   "source": "Reuters via KFGO",
+   "date": "2026-12-06",
+   "url": "https://kfgo.com/2026/12/06/south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths breach hits 14m records",
+   "cause": "Woolworths data listed on dark web",
    "effect": "Check supplier data safety",
-   "source": "Reuters",
-   "date": "2026-12-04",
-   "url": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
+   "source": "ABC",
+   "date": "2026-12-07",
+   "url": "https://abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870"
   },
   {
    "force": "regulations",
