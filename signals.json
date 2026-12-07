@@ -1,15 +1,15 @@
 {
- "asOf": "2026-12-07T06:52:07Z",
+ "asOf": "2026-12-07T18:50:29Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "World food prices fall 1.3%: FAO",
-   "effect": "Sugar, grain costs may ease",
-   "source": "FAO",
-   "date": "2026-12-04",
-   "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
+   "cause": "US posts surprise November job loss",
+   "effect": "Watch A$ and import costs",
+   "source": "Reuters via Business Recorder",
+   "date": "2026-12-07",
+   "url": "https://www.brecorder.com/news/40452406/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks"
   },
   {
    "force": "economy",
