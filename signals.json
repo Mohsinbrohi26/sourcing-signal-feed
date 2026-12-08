@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07T18:50:29Z",
+ "asOf": "2026-12-08T06:51:08Z",
  "items": [
   {
    "force": "economy",
@@ -15,31 +15,31 @@
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "Job ads fell 3.2% in November",
-   "effect": "Wage cost pressure may ease",
-   "source": "ABC",
-   "date": "2026-12-07",
-   "url": "https://abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
+   "cause": "RBA holds cash rate at 4.85%",
+   "effect": "Borrowing costs stay high",
+   "source": "RBA",
+   "date": "2026-12-08",
+   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Six tanker attacks reported off UAE",
+   "cause": "Tanker struck in Strait of Hormuz",
    "effect": "Fuel, freight risk stays",
-   "source": "Reuters via Arab News",
+   "source": "Reuters via MarineLink",
    "date": "2026-12-07",
-   "url": "https://www.arabnews.com/energy/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-3015509"
+   "url": "https://www.marinelink.com/news/oil-prices-slip-middle-east-tanker-544851"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Australia",
-   "cause": "China still leads mineral refining",
-   "effect": "Supply risk for metals",
+   "cause": "Canberra sues China-linked investors",
+   "effect": "Watch critical minerals",
    "source": "ABC",
-   "date": "2026-12-04",
-   "url": "https://www.abc.net.au/news/2026-12-04/australia-us-critical-minerals-deal-one-year-high-costs-funding/107349190"
+   "date": "2026-12-08",
+   "url": "https://www.abc.net.au/news/2026-12-08/federal-politics-live-blog-andrew-charlton-cgt/107472796"
   },
   {
    "force": "climate",
@@ -65,31 +65,31 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "Malware hits South African ports",
-   "effect": "Watch freight delays",
-   "source": "Reuters via KFGO",
-   "date": "2026-12-06",
-   "url": "https://kfgo.com/2026/12/06/south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/"
+   "cause": "Cyberattack halts LG Energy plants",
+   "effect": "Watch battery supply",
+   "source": "Reuters via CP24",
+   "date": "2026-12-07",
+   "url": "https://www.cp24.com/news/world/2026/12/07/cyberattacks-hit-global-companies-from-factory-floors-to-ipo/"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths data listed on dark web",
-   "effect": "Check supplier data safety",
+   "cause": "Woolworths shuts online shopping",
+   "effect": "Cyber risk to retail supply",
    "source": "ABC",
-   "date": "2026-12-07",
-   "url": "https://abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870"
+   "date": "2026-12-08",
+   "url": "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "US proposes excess-capacity tariffs",
+   "cause": "US tariff plan draws Asian pushback",
    "effect": "Watch Asian export prices",
-   "source": "USTR",
-   "date": "2026-12-02",
-   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action"
+   "source": "AP via North State Journal",
+   "date": "2026-12-05",
+   "url": "https://nsjonline.com/article/2026/12/china-us-trading-partners-tariff-plans/"
   },
   {
    "force": "regulations",
