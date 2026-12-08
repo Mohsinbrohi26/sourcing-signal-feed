@@ -1,35 +1,35 @@
 {
- "asOf": "2026-12-08T06:51:08Z",
+ "asOf": "2026-12-08T18:46:43Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "US posts surprise November job loss",
-   "effect": "Watch A$ and import costs",
-   "source": "Reuters via Business Recorder",
-   "date": "2026-12-07",
-   "url": "https://www.brecorder.com/news/40452406/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks"
+   "cause": "Oil holds near two-week low",
+   "effect": "Fuel costs may ease",
+   "source": "Reuters via AOL",
+   "date": "2026-12-08",
+   "url": "https://www.aol.com/articles/oil-extends-decline-surplus-concern-014924000.html"
   },
   {
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "RBA holds cash rate at 4.85%",
-   "effect": "Borrowing costs stay high",
-   "source": "RBA",
+   "cause": "A$ hits one-year low after RBA hold",
+   "effect": "Imports may cost more",
+   "source": "Reuters via Business Recorder",
    "date": "2026-12-08",
-   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+   "url": "https://www.brecorder.com/news/40452610/australia-dollar-hits-one-year-low-as-market-brings-forward-rate-cuts"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Tanker struck in Strait of Hormuz",
-   "effect": "Fuel, freight risk stays",
-   "source": "Reuters via MarineLink",
-   "date": "2026-12-07",
-   "url": "https://www.marinelink.com/news/oil-prices-slip-middle-east-tanker-544851"
+   "cause": "Houthi drone hits Saudi gas facility",
+   "effect": "Energy supply risk stays",
+   "source": "Reuters via Investing.com",
+   "date": "2026-12-08",
+   "url": "https://investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314"
   },
   {
    "force": "geopolitics",
@@ -45,51 +45,51 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Global",
-   "cause": "El Niño strongest since 1950: WMO",
-   "effect": "Watch crop supply and prices",
-   "source": "Reuters via TimesLIVE",
-   "date": "2026-12-03",
-   "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-03-supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo/"
+   "cause": "El Niño rain threatens Brazil soy",
+   "effect": "Watch soy and feed prices",
+   "source": "Reuters via WSAU",
+   "date": "2026-12-08",
+   "url": "https://wsau.com/2026/12/08/in-southern-brazil-farmers-are-caught-in-debt-trap-as-super-el-nino-threatens-crops"
   },
   {
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "Rain stalls NSW, Vic harvest",
-   "effect": "Grain quality at risk",
-   "source": "Grain Central",
-   "date": "2026-12-03",
-   "url": "https://www.graincentral.com/markets/feedgrain-focus-storm-lotto-slows-harvest/"
+   "cause": "Fire burns 11,000ha of WA Wheatbelt",
+   "effect": "Some grain crop may be lost",
+   "source": "ABC",
+   "date": "2026-12-08",
+   "url": "https://abc.net.au/news/2026-12-08/bushfire-cloud-forms-after-intense-western-australia-blaze/107474986"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "Cyberattack halts LG Energy plants",
-   "effect": "Watch battery supply",
-   "source": "Reuters via CP24",
-   "date": "2026-12-07",
-   "url": "https://www.cp24.com/news/world/2026/12/07/cyberattacks-hit-global-companies-from-factory-floors-to-ipo/"
+   "cause": "Nestle probes possible cyber attack",
+   "effect": "Cyber risk to food supply",
+   "source": "Bloomberg via Insurance Journal",
+   "date": "2026-12-08",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/08/894921.htm"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths shuts online shopping",
+   "cause": "Woolworths online still shut down",
    "effect": "Cyber risk to retail supply",
    "source": "ABC",
-   "date": "2026-12-08",
-   "url": "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488"
+   "date": "2026-12-09",
+   "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-wednesday/107477406"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "US tariff plan draws Asian pushback",
-   "effect": "Watch Asian export prices",
-   "source": "AP via North State Journal",
-   "date": "2026-12-05",
-   "url": "https://nsjonline.com/article/2026/12/china-us-trading-partners-tariff-plans/"
+   "cause": "US imports hit record in October",
+   "effect": "Watch freight rates",
+   "source": "Reuters via Taylorville Daily News",
+   "date": "2026-12-08",
+   "url": "https://www.taylorvilledailynews.com/ai-related-surge-in-imports-keeps-us-trade-deficit-under-pressure/"
   },
   {
    "force": "regulations",
