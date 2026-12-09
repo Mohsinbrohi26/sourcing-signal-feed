@@ -1,15 +1,15 @@
 {
- "asOf": "2026-12-09T06:51:44Z",
+ "asOf": "2026-12-09T18:46:20Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Oil dips as US fuel stocks rise",
-   "effect": "Fuel costs may ease",
-   "source": "Reuters via Yahoo Finance",
+   "cause": "Brent holds near $91 on ship risks",
+   "effect": "Fuel costs stay elevated",
+   "source": "Reuters via BOE Report",
    "date": "2026-12-09",
-   "url": "https://finance.yahoo.com/energy/articles/oil-edges-lower-us-crude-013458232.html"
+   "url": "https://boereport.com/2026/12/09/oil-prices-inch-up-amid-shipping-risks-even-as-us-crude-stocks-rise/"
   },
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Qatar LNG tanker hit near Hormuz",
+   "cause": "Six ships attacked in Gulf of Oman",
    "effect": "Gas and freight risk rises",
-   "source": "Reuters via The Express Tribune",
-   "date": "2026-12-08",
-   "url": "https://tribune.com.pk/story/2644513/lng-tanker-hit-by-projectile-catches-fire-near-oman-in-hormuz-strait-ukmto-says"
+   "source": "Bloomberg via Insurance Journal",
+   "date": "2026-12-09",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
   },
   {
    "force": "geopolitics",
@@ -65,31 +65,31 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "Nestle probes possible cyber attack",
-   "effect": "Cyber risk to food supply",
-   "source": "Bloomberg via Insurance Journal",
-   "date": "2026-12-08",
-   "url": "https://www.insurancejournal.com/news/international/2026/12/08/894921.htm"
+   "cause": "Hack halts top Korean battery maker",
+   "effect": "Watch battery supply",
+   "source": "AFP and Reuters via Al Jazeera",
+   "date": "2026-12-09",
+   "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths depots manual after hack",
+   "cause": "Woolworths online shops still down",
    "effect": "Store supply may be delayed",
    "source": "ABC",
-   "date": "2026-12-09",
-   "url": "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
+   "date": "2026-12-10",
+   "url": "https://www.abc.net.au/news/2026-12-10/woolworths-shoppers-get-scam-emails-after-cyber-attack/107473208"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "US imports hit record in October",
-   "effect": "Watch freight rates",
-   "source": "Reuters via Taylorville Daily News",
-   "date": "2026-12-08",
-   "url": "https://www.taylorvilledailynews.com/ai-related-surge-in-imports-keeps-us-trade-deficit-under-pressure/"
+   "cause": "Mexico, US in talks to ease tariffs",
+   "effect": "Watch steel, aluminium costs",
+   "source": "Reuters via KWSN",
+   "date": "2026-12-09",
+   "url": "https://kwsn.com/2026/12/09/us-mexico-meeting-at-g20-hinges-on-trade-deal-sheinbaum-says/"
   },
   {
    "force": "regulations",
