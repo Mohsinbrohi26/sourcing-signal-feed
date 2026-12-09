@@ -1,35 +1,35 @@
 {
- "asOf": "2026-12-08T18:46:43Z",
+ "asOf": "2026-12-09T06:51:44Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Oil holds near two-week low",
+   "cause": "Oil dips as US fuel stocks rise",
    "effect": "Fuel costs may ease",
-   "source": "Reuters via AOL",
-   "date": "2026-12-08",
-   "url": "https://www.aol.com/articles/oil-extends-decline-surplus-concern-014924000.html"
+   "source": "Reuters via Yahoo Finance",
+   "date": "2026-12-09",
+   "url": "https://finance.yahoo.com/energy/articles/oil-edges-lower-us-crude-013458232.html"
   },
   {
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "A$ hits one-year low after RBA hold",
-   "effect": "Imports may cost more",
-   "source": "Reuters via Business Recorder",
+   "cause": "RBA holds cash rate at 4.85%",
+   "effect": "Borrowing costs stay high",
+   "source": "RBA",
    "date": "2026-12-08",
-   "url": "https://www.brecorder.com/news/40452610/australia-dollar-hits-one-year-low-as-market-brings-forward-rate-cuts"
+   "url": "https://www.rba.gov.au/"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Houthi drone hits Saudi gas facility",
-   "effect": "Energy supply risk stays",
-   "source": "Reuters via Investing.com",
+   "cause": "Qatar LNG tanker hit near Hormuz",
+   "effect": "Gas and freight risk rises",
+   "source": "Reuters via The Express Tribune",
    "date": "2026-12-08",
-   "url": "https://investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314"
+   "url": "https://tribune.com.pk/story/2644513/lng-tanker-hit-by-projectile-catches-fire-near-oman-in-hormuz-strait-ukmto-says"
   },
   {
    "force": "geopolitics",
@@ -75,11 +75,11 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths online still shut down",
-   "effect": "Cyber risk to retail supply",
+   "cause": "Woolworths depots manual after hack",
+   "effect": "Store supply may be delayed",
    "source": "ABC",
    "date": "2026-12-09",
-   "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-wednesday/107477406"
+   "url": "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
   },
   {
    "force": "regulations",
