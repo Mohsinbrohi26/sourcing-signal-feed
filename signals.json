@@ -1,15 +1,15 @@
 {
- "asOf": "2026-12-09T18:46:20Z",
+ "asOf": "2026-12-10T06:45:48Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Brent holds near $91 on ship risks",
-   "effect": "Fuel costs stay elevated",
-   "source": "Reuters via BOE Report",
-   "date": "2026-12-09",
-   "url": "https://boereport.com/2026/12/09/oil-prices-inch-up-amid-shipping-risks-even-as-us-crude-stocks-rise/"
+   "cause": "US Fed lifts rates to 4-4.25%",
+   "effect": "A$ softer; import cost risk",
+   "source": "ABC",
+   "date": "2026-12-10",
+   "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
   },
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Six ships attacked in Gulf of Oman",
-   "effect": "Gas and freight risk rises",
-   "source": "Bloomberg via Insurance Journal",
-   "date": "2026-12-09",
-   "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
+   "cause": "US urges ships to resume Hormuz runs",
+   "effect": "Oil, gas freight risk stays",
+   "source": "Financial Times via Business Standard",
+   "date": "2026-12-10",
+   "url": "https://www.business-standard.com/amp/world-news/take-risk-and-get-oil-through-strait-of-hormuz-us-tells-shipowners-126121000223_1.html"
   },
   {
    "force": "geopolitics",
@@ -55,31 +55,31 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "Fire burns 11,000ha of WA Wheatbelt",
-   "effect": "Some grain crop may be lost",
+   "cause": "NSW forecast to hit 40s from Sunday",
+   "effect": "Watch fire risk to transport",
    "source": "ABC",
-   "date": "2026-12-08",
-   "url": "https://abc.net.au/news/2026-12-08/bushfire-cloud-forms-after-intense-western-australia-blaze/107474986"
+   "date": "2026-12-10",
+   "url": "https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "Hack halts top Korean battery maker",
-   "effect": "Watch battery supply",
-   "source": "AFP and Reuters via Al Jazeera",
-   "date": "2026-12-09",
-   "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount"
+   "cause": "Ship, port ransomware cases up 224%",
+   "effect": "Watch port delay risk",
+   "source": "Daily Cargo News",
+   "date": "2026-12-10",
+   "url": "https://www.thedcn.com.au/news/global-maritime-ransomware-surge-prompts-concern-for-australian-ports"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths online shops still down",
-   "effect": "Store supply may be delayed",
+   "cause": "Woolworths: no date for online fix",
+   "effect": "Store deliveries restarting",
    "source": "ABC",
    "date": "2026-12-10",
-   "url": "https://www.abc.net.au/news/2026-12-10/woolworths-shoppers-get-scam-emails-after-cyber-attack/107473208"
+   "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
   },
   {
    "force": "regulations",
