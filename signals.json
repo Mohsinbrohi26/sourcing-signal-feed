@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10T06:45:48Z",
+ "asOf": "2026-12-10T18:50:15Z",
  "items": [
   {
    "force": "economy",
@@ -45,11 +45,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Global",
-   "cause": "El Niño rain threatens Brazil soy",
-   "effect": "Watch soy and feed prices",
-   "source": "Reuters via WSAU",
-   "date": "2026-12-08",
-   "url": "https://wsau.com/2026/12/08/in-southern-brazil-farmers-are-caught-in-debt-trap-as-super-el-nino-threatens-crops"
+   "cause": "NOAA: strong El Niño likely to March",
+   "effect": "Watch crop and feed prices",
+   "source": "NOAA",
+   "date": "2026-12-10",
+   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
   },
   {
    "force": "climate",
@@ -75,8 +75,8 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths: no date for online fix",
-   "effect": "Store deliveries restarting",
+   "cause": "ASD warns of critical Microsoft flaw",
+   "effect": "Supplier outage risk",
    "source": "ABC",
    "date": "2026-12-10",
    "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
@@ -85,11 +85,11 @@
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "Mexico, US in talks to ease tariffs",
-   "effect": "Watch steel, aluminium costs",
-   "source": "Reuters via KWSN",
-   "date": "2026-12-09",
-   "url": "https://kwsn.com/2026/12/09/us-mexico-meeting-at-g20-hinges-on-trade-deal-sheinbaum-says/"
+   "cause": "US says it will extend China truce",
+   "effect": "Tariff risk may ease for now",
+   "source": "Reuters via WHTC",
+   "date": "2026-12-10",
+   "url": "https://whtc.com/2026/12/10/trump-says-us-will-extend-trade-truce-with-china/"
   },
   {
    "force": "regulations",
