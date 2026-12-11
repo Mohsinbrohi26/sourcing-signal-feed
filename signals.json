@@ -1,15 +1,15 @@
 {
- "asOf": "2026-12-11T06:51:05Z",
+ "asOf": "2026-12-11T18:46:33Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Wall Street slides 2.9% overnight",
-   "effect": "A$ below 65c; imports dearer",
-   "source": "ABC",
+   "cause": "Oil falls over 5% to August low",
+   "effect": "Fuel, freight costs may ease",
+   "source": "Reuters via Lufkin Daily News",
    "date": "2026-12-11",
-   "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
+   "url": "https://lufkindailynews.com/news_reuters/business/oil-falls-over-5-after-us-house-vote-to-curb-iran-war-netanyahu-ouster/article_58d2058d-d4f0-519d-b012-f40313bbb691.html"
   },
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "US urges ships to resume Hormuz runs",
-   "effect": "Oil, gas freight risk stays",
-   "source": "Financial Times via Business Standard",
-   "date": "2026-12-10",
-   "url": "https://www.business-standard.com/amp/world-news/take-risk-and-get-oil-through-strait-of-hormuz-us-tells-shipowners-126121000223_1.html"
+   "cause": "US House votes to curb Iran war",
+   "effect": "Hormuz risk stays for now",
+   "source": "ABC",
+   "date": "2026-12-11",
+   "url": "https://www.abc.net.au/news/2026-12-11/us-house-of-reps-approves-effort-to-stop-iran-war/107488150"
   },
   {
    "force": "geopolitics",
@@ -65,21 +65,21 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "Ship, port ransomware cases up 224%",
-   "effect": "Watch port delay risk",
-   "source": "Daily Cargo News",
+   "cause": "Cyberattack hits LG battery plants",
+   "effect": "Watch battery, parts supply",
+   "source": "Reuters via Cyprus Shipping News",
    "date": "2026-12-10",
-   "url": "https://www.thedcn.com.au/news/global-maritime-ransomware-surge-prompts-concern-for-australian-ports"
+   "url": "https://cyprusshippingnews.com/2026/12/10/cyberattacks-hit-global-companies-from-factory-floors-to-ipo/"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths online shop still offline",
-   "effect": "Fresh produce orders at risk",
+   "cause": "Woolworths hack halts grower orders",
+   "effect": "Watch fresh produce supply",
    "source": "ABC",
    "date": "2026-12-11",
-   "url": "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198"
+   "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
   },
   {
    "force": "regulations",
