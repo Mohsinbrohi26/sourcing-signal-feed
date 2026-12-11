@@ -1,25 +1,25 @@
 {
- "asOf": "2026-12-10T18:50:15Z",
+ "asOf": "2026-12-11T06:51:05Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "US Fed lifts rates to 4-4.25%",
-   "effect": "A$ softer; import cost risk",
+   "cause": "Wall Street slides 2.9% overnight",
+   "effect": "A$ below 65c; imports dearer",
    "source": "ABC",
-   "date": "2026-12-10",
-   "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+   "date": "2026-12-11",
+   "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
   },
   {
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "RBA holds cash rate at 4.85%",
-   "effect": "Borrowing costs stay high",
-   "source": "RBA",
-   "date": "2026-12-08",
-   "url": "https://www.rba.gov.au/"
+   "cause": "MYEFO cuts growth forecast to 1.5%",
+   "effect": "Softer demand; watch prices",
+   "source": "ABC",
+   "date": "2026-12-11",
+   "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
   },
   {
    "force": "geopolitics",
@@ -55,11 +55,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "NSW forecast to hit 40s from Sunday",
-   "effect": "Watch fire risk to transport",
+   "cause": "BoM: severe heatwave for south-east",
+   "effect": "Watch fire, transport risk",
    "source": "ABC",
-   "date": "2026-12-10",
-   "url": "https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458"
+   "date": "2026-12-11",
+   "url": "https://www.abc.net.au/news/2026-12-11/nsw-heatwave-to-hit-south-east-states-this-weekend/107485608"
   },
   {
    "force": "technology",
@@ -75,11 +75,11 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "ASD warns of critical Microsoft flaw",
-   "effect": "Supplier outage risk",
+   "cause": "Woolworths online shop still offline",
+   "effect": "Fresh produce orders at risk",
    "source": "ABC",
-   "date": "2026-12-10",
-   "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+   "date": "2026-12-11",
+   "url": "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198"
   },
   {
    "force": "regulations",
@@ -95,11 +95,11 @@
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Australia",
-   "cause": "EU trade deal set to pass Senate",
-   "effect": "EU tariffs on exports may go",
-   "source": "AAP via The New Daily",
-   "date": "2026-12-01",
-   "url": "https://thenewdaily.com.au/news/politics/australian-politics/2026/12/01/greens-eu-trade-deal"
+   "cause": "Court clears NW Shelf gas to 2070",
+   "effect": "WA gas supply risk may ease",
+   "source": "ABC",
+   "date": "2026-12-11",
+   "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
   }
  ]
 }
