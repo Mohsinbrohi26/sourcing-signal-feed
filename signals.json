@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11T18:46:33Z",
+ "asOf": "2026-12-12T06:55:23Z",
  "items": [
   {
    "force": "economy",
@@ -15,8 +15,8 @@
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "MYEFO cuts growth forecast to 1.5%",
-   "effect": "Softer demand; watch prices",
+   "cause": "Aussie dollar slips to 64.8 US cents",
+   "effect": "Imports may cost more",
    "source": "ABC",
    "date": "2026-12-11",
    "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
@@ -35,47 +35,47 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Australia",
-   "cause": "Canberra sues China-linked investors",
-   "effect": "Watch critical minerals",
-   "source": "ABC",
-   "date": "2026-12-08",
-   "url": "https://www.abc.net.au/news/2026-12-08/federal-politics-live-blog-andrew-charlton-cgt/107472796"
-  },
-  {
-   "force": "climate",
-   "label": "Climate change",
-   "place": "Global",
-   "cause": "NOAA: strong El Niño likely to March",
-   "effect": "Watch crop and feed prices",
-   "source": "NOAA",
-   "date": "2026-12-10",
-   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
-  },
-  {
-   "force": "climate",
-   "label": "Climate change",
-   "place": "Australia",
-   "cause": "BoM: severe heatwave for south-east",
-   "effect": "Watch fire, transport risk",
+   "cause": "PM heading to G20 summit in Florida",
+   "effect": "Watch trade, tariff talks",
    "source": "ABC",
    "date": "2026-12-11",
-   "url": "https://www.abc.net.au/news/2026-12-11/nsw-heatwave-to-hit-south-east-states-this-weekend/107485608"
+   "url": "https://www.abc.net.au/news/2026-12-11/federal-politics-live-blog-myefo-mid-year-budget-update/107484682"
+  },
+  {
+   "force": "climate",
+   "label": "Climate change",
+   "place": "Global",
+   "cause": "Brazil rain, drought worry new soy",
+   "effect": "Watch oilseed, feed prices",
+   "source": "Grain Central",
+   "date": "2026-12-11",
+   "url": "https://www.graincentral.com/markets/daily-market-wire-11-december-2026/"
+  },
+  {
+   "force": "climate",
+   "label": "Climate change",
+   "place": "Australia",
+   "cause": "BoM: Qld heatwave warnings to Monday",
+   "effect": "Watch fire, freight risk",
+   "source": "ABC",
+   "date": "2026-12-12",
+   "url": "https://www.abc.net.au/news/2026-12-12/heatwave-warnings-issued-across-queensland-for-start-holidays/107490454"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "Cyberattack hits LG battery plants",
-   "effect": "Watch battery, parts supply",
-   "source": "Reuters via Cyprus Shipping News",
-   "date": "2026-12-10",
-   "url": "https://cyprusshippingnews.com/2026/12/10/cyberattacks-hit-global-companies-from-factory-floors-to-ipo/"
+   "cause": "NSA urges swift encryption upgrade",
+   "effect": "Watch payment, data risk",
+   "source": "ABC",
+   "date": "2026-12-12",
+   "url": "https://www.abc.net.au/news/2026-12-12/ai-cracks-cryptography-foundation-of-digital-security/107488864"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths hack halts grower orders",
+   "cause": "Woolworths hack leaves produce gaps",
    "effect": "Watch fresh produce supply",
    "source": "ABC",
    "date": "2026-12-11",
