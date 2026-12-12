@@ -1,25 +1,25 @@
 {
- "asOf": "2026-12-12T06:55:23Z",
+ "asOf": "2026-12-12T18:51:46Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Oil falls over 5% to August low",
+   "cause": "Brent settles 6% down at August low",
    "effect": "Fuel, freight costs may ease",
-   "source": "Reuters via Lufkin Daily News",
-   "date": "2026-12-11",
-   "url": "https://lufkindailynews.com/news_reuters/business/oil-falls-over-5-after-us-house-vote-to-curb-iran-war-netanyahu-ouster/article_58d2058d-d4f0-519d-b012-f40313bbb691.html"
+   "source": "Reuters via The Star",
+   "date": "2026-12-12",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/hoping-for-better-times-oil-falls-to-lowest-since-aug-as-us-house-votes-to-curb-iran-war"
   },
   {
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "Aussie dollar slips to 64.8 US cents",
-   "effect": "Imports may cost more",
+   "cause": "Budget update cuts growth to 1.5%",
+   "effect": "Softer demand; watch dollar",
    "source": "ABC",
-   "date": "2026-12-11",
-   "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
+   "date": "2026-12-12",
+   "url": "https://www.abc.net.au/news/2026-12-12/myefo-economy-recession-inflation-government-spending/107491006"
   },
   {
    "force": "geopolitics",
