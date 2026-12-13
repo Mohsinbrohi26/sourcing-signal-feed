@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-13T06:50:49Z",
+ "asOf": "2026-12-13T18:51:23Z",
  "items": [
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "US House votes to curb Iran war",
-   "effect": "Hormuz risk stays for now",
-   "source": "ABC",
-   "date": "2026-12-11",
-   "url": "https://www.abc.net.au/news/2026-12-11/us-house-of-reps-approves-effort-to-stop-iran-war/107488150"
+   "cause": "Iran says 5 tankers hit Hormuz mines",
+   "effect": "Oil, freight risk may rise",
+   "source": "Reuters via WHBL",
+   "date": "2026-12-13",
+   "url": "https://whbl.com/2026/12/13/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
   },
   {
    "force": "geopolitics",
@@ -45,11 +45,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Global",
-   "cause": "Brazil rain, drought worry new soy",
-   "effect": "Watch oilseed, feed prices",
-   "source": "Grain Central",
-   "date": "2026-12-11",
-   "url": "https://www.graincentral.com/markets/daily-market-wire-11-december-2026/"
+   "cause": "Fiji expects El Nino peak in January",
+   "effect": "Watch dry-season crop risk",
+   "source": "ABC",
+   "date": "2026-12-13",
+   "url": "https://www.abc.net.au/news/2026-12-13/pacific-el-nino-drought-fiji-water/107456062"
   },
   {
    "force": "climate",
@@ -85,11 +85,11 @@
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "US says it will extend China truce",
-   "effect": "Tariff risk may ease for now",
-   "source": "Reuters via WHTC",
-   "date": "2026-12-10",
-   "url": "https://whtc.com/2026/12/10/trump-says-us-will-extend-trade-truce-with-china/"
+   "cause": "US plans Vietnam trade deal at G20",
+   "effect": "Watch tariff shifts in Asia",
+   "source": "Reuters via WHBL",
+   "date": "2026-12-12",
+   "url": "https://whbl.com/2026/12/12/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/"
   },
   {
    "force": "regulations",
