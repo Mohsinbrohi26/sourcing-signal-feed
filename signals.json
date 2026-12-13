@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-12T18:51:46Z",
+ "asOf": "2026-12-13T06:50:49Z",
  "items": [
   {
    "force": "economy",
@@ -35,11 +35,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Australia",
-   "cause": "PM heading to G20 summit in Florida",
-   "effect": "Watch trade, tariff talks",
+   "cause": "PM in Miami for G20 leaders' summit",
+   "effect": "Watch AI rules, trade talks",
    "source": "ABC",
-   "date": "2026-12-11",
-   "url": "https://www.abc.net.au/news/2026-12-11/federal-politics-live-blog-myefo-mid-year-budget-update/107484682"
+   "date": "2026-12-13",
+   "url": "https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938"
   },
   {
    "force": "climate",
@@ -75,11 +75,11 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths hack leaves produce gaps",
-   "effect": "Watch fresh produce supply",
+   "cause": "Woolworths hack halves pig intake",
+   "effect": "Watch pork, fresh supply",
    "source": "ABC",
-   "date": "2026-12-11",
-   "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
+   "date": "2026-12-12",
+   "url": "https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774"
   },
   {
    "force": "regulations",
