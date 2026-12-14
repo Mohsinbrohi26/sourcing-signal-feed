@@ -1,45 +1,45 @@
 {
- "asOf": "2026-12-13T18:51:23Z",
+ "asOf": "2026-12-14T06:46:59Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Brent settles 6% down at August low",
-   "effect": "Fuel, freight costs may ease",
-   "source": "Reuters via The Star",
-   "date": "2026-12-12",
-   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/hoping-for-better-times-oil-falls-to-lowest-since-aug-as-us-house-votes-to-curb-iran-war"
+   "cause": "Brent rises 1% after Houthi attacks",
+   "effect": "Fuel cost relief may stall",
+   "source": "ABC",
+   "date": "2026-12-14",
+   "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
   },
   {
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "Budget update cuts growth to 1.5%",
-   "effect": "Softer demand; watch dollar",
+   "cause": "CBA: wage growth edges up to 3.3%",
+   "effect": "Labour costs still rising",
    "source": "ABC",
-   "date": "2026-12-12",
-   "url": "https://www.abc.net.au/news/2026-12-12/myefo-economy-recession-inflation-government-spending/107491006"
+   "date": "2026-12-14",
+   "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Iran says 5 tankers hit Hormuz mines",
+   "cause": "Tanker hit, set ablaze near Hormuz",
    "effect": "Oil, freight risk may rise",
-   "source": "Reuters via WHBL",
-   "date": "2026-12-13",
-   "url": "https://whbl.com/2026/12/13/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
+   "source": "Seatrade Maritime",
+   "date": "2026-12-14",
+   "url": "https://www.seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Australia",
-   "cause": "PM in Miami for G20 leaders' summit",
-   "effect": "Watch AI rules, trade talks",
-   "source": "ABC",
-   "date": "2026-12-13",
-   "url": "https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938"
+   "cause": "PM to press AI firms at G20 on hacks",
+   "effect": "Watch cyber rules for firms",
+   "source": "SBS News (AAP, Reuters)",
+   "date": "2026-12-14",
+   "url": "https://www.sbs.com.au/news/article/trade-war-and-ai-the-big-issues-facing-world-leaders-at-the-g20-this-week/unzxg848j"
   },
   {
    "force": "climate",
@@ -55,51 +55,51 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "BoM: Qld heatwave warnings to Monday",
-   "effect": "Watch fire, freight risk",
+   "cause": "Severe Qld heatwave peaks Wednesday",
+   "effect": "Watch fresh produce, freight",
    "source": "ABC",
-   "date": "2026-12-12",
-   "url": "https://www.abc.net.au/news/2026-12-12/heatwave-warnings-issued-across-queensland-for-start-holidays/107490454"
+   "date": "2026-12-14",
+   "url": "https://www.abc.net.au/news/2026-12-14/queensland-heatwave-conditions-continue-until-wednesday/107493886"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "NSA urges swift encryption upgrade",
-   "effect": "Watch payment, data risk",
-   "source": "ABC",
-   "date": "2026-12-12",
-   "url": "https://www.abc.net.au/news/2026-12-12/ai-cracks-cryptography-foundation-of-digital-security/107488864"
-  },
-  {
-   "force": "technology",
-   "label": "Technology and cyber risk",
-   "place": "Australia",
-   "cause": "Woolworths hack halves pig intake",
-   "effect": "Watch pork, fresh supply",
-   "source": "ABC",
-   "date": "2026-12-12",
-   "url": "https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774"
-  },
-  {
-   "force": "regulations",
-   "label": "Regulations and trade",
-   "place": "Global",
-   "cause": "US plans Vietnam trade deal at G20",
-   "effect": "Watch tariff shifts in Asia",
+   "cause": "US curbs AI chip sales to 5 nations",
+   "effect": "Watch electronics supply",
    "source": "Reuters via WHBL",
-   "date": "2026-12-12",
-   "url": "https://whbl.com/2026/12/12/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/"
+   "date": "2026-12-13",
+   "url": "https://whbl.com/2026/12/13/explainer-what-to-expect-from-this-weeks-g20-summit/"
+  },
+  {
+   "force": "technology",
+   "label": "Technology and cyber risk",
+   "place": "Australia",
+   "cause": "Woolworths hack cuts sales by $180m",
+   "effect": "Watch grocery supply gaps",
+   "source": "ABC",
+   "date": "2026-12-14",
+   "url": "https://www.abc.net.au/news/2026-12-14/cyber-attack-south-australian-businesses-nippys/107495636"
+  },
+  {
+   "force": "regulations",
+   "label": "Regulations and trade",
+   "place": "Global",
+   "cause": "US-China truce due to end 10 Jan",
+   "effect": "Watch tariffs, rare earths",
+   "source": "Reuters via WHBL",
+   "date": "2026-12-13",
+   "url": "https://whbl.com/2026/12/13/explainer-what-to-expect-from-this-weeks-g20-summit/"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Australia",
-   "cause": "Court clears NW Shelf gas to 2070",
-   "effect": "WA gas supply risk may ease",
+   "cause": "Faster ACCC cyber waivers from Tues",
+   "effect": "Firms may team up on supply",
    "source": "ABC",
-   "date": "2026-12-11",
-   "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
+   "date": "2026-12-14",
+   "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
   }
  ]
 }
