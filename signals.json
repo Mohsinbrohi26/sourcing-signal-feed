@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14T06:46:59Z",
+ "asOf": "2026-12-14T18:50:50Z",
  "items": [
   {
    "force": "economy",
@@ -35,11 +35,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Australia",
-   "cause": "PM to press AI firms at G20 on hacks",
-   "effect": "Watch cyber rules for firms",
-   "source": "SBS News (AAP, Reuters)",
+   "cause": "PM meets AI chiefs at G20 on hacks",
+   "effect": "Watch AI, cyber rules ahead",
+   "source": "ABC",
    "date": "2026-12-14",
-   "url": "https://www.sbs.com.au/news/article/trade-war-and-ai-the-big-issues-facing-world-leaders-at-the-g20-this-week/unzxg848j"
+   "url": "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640"
   },
   {
    "force": "climate",
@@ -75,21 +75,21 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths hack cuts sales by $180m",
-   "effect": "Watch grocery supply gaps",
+   "cause": "Woolworths hack: no date for web fix",
+   "effect": "Supplier orders at risk",
    "source": "ABC",
    "date": "2026-12-14",
-   "url": "https://www.abc.net.au/news/2026-12-14/cyber-attack-south-australian-businesses-nippys/107495636"
+   "url": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "US-China truce due to end 10 Jan",
-   "effect": "Watch tariffs, rare earths",
-   "source": "Reuters via WHBL",
-   "date": "2026-12-13",
-   "url": "https://whbl.com/2026/12/13/explainer-what-to-expect-from-this-weeks-g20-summit/"
+   "cause": "US, Vietnam due to sign trade deal",
+   "effect": "Watch Asian sourcing costs",
+   "source": "AP via PBS NewsHour",
+   "date": "2026-12-14",
+   "url": "https://www.pbs.org/newshour/world/mar-a-lago-g20-summit-talks-expected-to-touch-on-ai-and-war-in-ukraine"
   },
   {
    "force": "regulations",
