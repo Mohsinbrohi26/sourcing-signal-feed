@@ -1,65 +1,65 @@
 {
- "asOf": "2026-12-14T18:50:50Z",
+ "asOf": "2026-12-15T06:46:08Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Brent rises 1% after Houthi attacks",
-   "effect": "Fuel cost relief may stall",
+   "cause": "Brent slips 0.6% to about US$84",
+   "effect": "Fuel costs may ease a touch",
    "source": "ABC",
-   "date": "2026-12-14",
-   "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+   "date": "2026-12-15",
+   "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
   },
   {
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "CBA: wage growth edges up to 3.3%",
-   "effect": "Labour costs still rising",
+   "cause": "A$ hits lowest in more than a year",
+   "effect": "Imports cost more in A$",
    "source": "ABC",
-   "date": "2026-12-14",
-   "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+   "date": "2026-12-15",
+   "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Tanker hit, set ablaze near Hormuz",
-   "effect": "Oil, freight risk may rise",
-   "source": "Seatrade Maritime",
+   "cause": "Iran threatens Hormuz ship curbs",
+   "effect": "Watch oil and freight costs",
+   "source": "Splash247",
    "date": "2026-12-14",
-   "url": "https://www.seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims"
+   "url": "https://splash247.com/no-respite-for-tankers-in-hormuz/"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Australia",
-   "cause": "PM meets AI chiefs at G20 on hacks",
-   "effect": "Watch AI, cyber rules ahead",
+   "cause": "PM, France discuss EU trade deal",
+   "effect": "EU import duties may ease",
    "source": "ABC",
-   "date": "2026-12-14",
-   "url": "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640"
+   "date": "2026-12-15",
+   "url": "https://www.abc.net.au/news/2026-12-15/federal-politics-live-blog-albanese-trump/107500250"
   },
   {
    "force": "climate",
    "label": "Climate change",
    "place": "Global",
-   "cause": "Fiji expects El Nino peak in January",
-   "effect": "Watch dry-season crop risk",
+   "cause": "NOAA cuts record El Nino odds to 25%",
+   "effect": "Watch grain, crop supply",
    "source": "ABC",
-   "date": "2026-12-13",
-   "url": "https://www.abc.net.au/news/2026-12-13/pacific-el-nino-drought-fiji-water/107456062"
+   "date": "2026-12-15",
+   "url": "https://www.abc.net.au/news/2026-12-15/humid-heat-flagged-as-major-risk-in-state-of-the-climate-report/107447866"
   },
   {
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "Severe Qld heatwave peaks Wednesday",
-   "effect": "Watch fresh produce, freight",
-   "source": "ABC",
-   "date": "2026-12-14",
-   "url": "https://www.abc.net.au/news/2026-12-14/queensland-heatwave-conditions-continue-until-wednesday/107493886"
+   "cause": "BoM: southern cool-season rain down",
+   "effect": "Winter crop risk may grow",
+   "source": "Bureau of Meteorology",
+   "date": "2026-12-15",
+   "url": "https://www.bom.gov.au/news-and-media/state-of-the-climate-2026-report"
   },
   {
    "force": "technology",
@@ -75,21 +75,21 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths hack: no date for web fix",
-   "effect": "Supplier orders at risk",
-   "source": "ABC",
-   "date": "2026-12-14",
-   "url": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898"
+   "cause": "Woolworths hack cost hits A$180m",
+   "effect": "Fresh supply gaps persist",
+   "source": "AP via News4JAX",
+   "date": "2026-12-15",
+   "url": "https://www.news4jax.com/business/2026/12/15/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "US, Vietnam due to sign trade deal",
-   "effect": "Watch Asian sourcing costs",
-   "source": "AP via PBS NewsHour",
-   "date": "2026-12-14",
-   "url": "https://www.pbs.org/newshour/world/mar-a-lago-g20-summit-talks-expected-to-touch-on-ai-and-war-in-ukraine"
+   "cause": "US, India sign interim trade deal",
+   "effect": "Watch Indian supply costs",
+   "source": "Reuters via Business Recorder",
+   "date": "2026-12-15",
+   "url": "https://brecorder.com/news/40453693/trump-signs-trade-deal-with-india-tariff-details-pending"
   },
   {
    "force": "regulations",
