@@ -1,15 +1,15 @@
 {
- "asOf": "2026-12-15T06:46:08Z",
+ "asOf": "2026-12-15T18:51:31Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Brent slips 0.6% to about US$84",
-   "effect": "Fuel costs may ease a touch",
-   "source": "ABC",
+   "cause": "Brent falls 2.3% to four-month low",
+   "effect": "Fuel costs may ease",
+   "source": "Reuters via WNCY",
    "date": "2026-12-15",
-   "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+   "url": "https://wncy.com/2026/12/15/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats/"
   },
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Iran threatens Hormuz ship curbs",
-   "effect": "Watch oil and freight costs",
-   "source": "Splash247",
-   "date": "2026-12-14",
-   "url": "https://splash247.com/no-respite-for-tankers-in-hormuz/"
+   "cause": "LNG tanker struck in Hormuz: UKMTO",
+   "effect": "Watch gas and freight costs",
+   "source": "Reuters via WNCY",
+   "date": "2026-12-15",
+   "url": "https://wncy.com/2026/12/15/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats/"
   },
   {
    "force": "geopolitics",
