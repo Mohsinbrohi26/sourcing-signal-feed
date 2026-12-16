@@ -1,35 +1,35 @@
 {
- "asOf": "2026-12-16T06:50:32Z",
+ "asOf": "2026-12-16T18:51:15Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Brent up 1% to US$84 after 4-mth low",
+   "cause": "Brent up 1.9% to US$84.71, off lows",
    "effect": "Fuel relief may stall",
-   "source": "Reuters via Business Recorder",
+   "source": "Reuters via Euronext",
    "date": "2026-12-16",
-   "url": "https://www.brecorder.com/news/40453873/oil-rebounds-on-us-inventory-draw-shipping-tensions"
+   "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-more-1-remain-near-four-month-lows"
   },
   {
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "A$ hits lowest in more than a year",
+   "cause": "A$ slips 0.2% to 64.26 US cents",
    "effect": "Imports cost more in A$",
    "source": "ABC",
-   "date": "2026-12-15",
-   "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+   "date": "2026-12-16",
+   "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Drone hits tanker near Iraq port",
+   "cause": "UKMTO: 4 ships attacked near Hormuz",
    "effect": "Watch fuel, freight costs",
-   "source": "Reuters via Business Recorder",
-   "date": "2026-12-16",
-   "url": "https://www.brecorder.com/news/40453873/oil-rebounds-on-us-inventory-draw-shipping-tensions"
+   "source": "ABC News (US)",
+   "date": "2026-12-15",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
   },
   {
    "force": "geopolitics",
@@ -55,51 +55,51 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "Heat, storms interrupt WA harvest",
-   "effect": "Watch WA grain quality",
-   "source": "Grain Central",
-   "date": "2026-12-15",
-   "url": "https://www.graincentral.com/news/cbh-receivals-pass-18-6mt-as-harvest-winds-down/"
+   "cause": "BoM: 10-50mm rain in south-west WA",
+   "effect": "Watch WA harvest, quality",
+   "source": "Bureau of Meteorology via Sheep Central",
+   "date": "2026-12-16",
+   "url": "https://www.sheepcentral.com/bom-weekly-rainfall-update-15-december-2026-outlook/"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "US curbs AI chip sales to 5 nations",
+   "cause": "China: US open to more chip sales",
    "effect": "Watch electronics supply",
-   "source": "Reuters via WHBL",
-   "date": "2026-12-13",
-   "url": "https://whbl.com/2026/12/13/explainer-what-to-expect-from-this-weeks-g20-summit/"
-  },
-  {
-   "force": "technology",
-   "label": "Technology and cyber risk",
-   "place": "Australia",
-   "cause": "Woolworths hack cost hits A$180m",
-   "effect": "Fresh supply gaps persist",
-   "source": "AP via News4JAX",
-   "date": "2026-12-15",
-   "url": "https://www.news4jax.com/business/2026/12/15/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
-  },
-  {
-   "force": "regulations",
-   "label": "Regulations and trade",
-   "place": "Global",
-   "cause": "US eyes short China truce extension",
-   "effect": "Watch tariffs past 10 Jan",
-   "source": "Reuters via WHBL",
-   "date": "2026-12-15",
-   "url": "https://whbl.com/2026/12/15/us-trade-chief-eyes-short-term-china-truce-extension-ahead-of-trump-xi-dinner/"
-  },
-  {
-   "force": "regulations",
-   "label": "Regulations and trade",
-   "place": "Australia",
-   "cause": "PM calls national cabinet on cyber",
-   "effect": "New cyber rules may follow",
    "source": "ABC",
    "date": "2026-12-16",
-   "url": "https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198"
+   "url": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932"
+  },
+  {
+   "force": "technology",
+   "label": "Technology and cyber risk",
+   "place": "Australia",
+   "cause": "Woolworths online out until new year",
+   "effect": "Watch supplier orders",
+   "source": "ABC",
+   "date": "2026-12-16",
+   "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
+  },
+  {
+   "force": "regulations",
+   "label": "Regulations and trade",
+   "place": "Global",
+   "cause": "US-China truce still ends 10 Jan",
+   "effect": "Watch tariffs past 10 Jan",
+   "source": "ABC",
+   "date": "2026-12-16",
+   "url": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932"
+  },
+  {
+   "force": "regulations",
+   "label": "Regulations and trade",
+   "place": "Australia",
+   "cause": "COFCO units fined A$15m over wheat",
+   "effect": "Wheat pricing under scrutiny",
+   "source": "ABC",
+   "date": "2026-12-16",
+   "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
   }
  ]
 }
