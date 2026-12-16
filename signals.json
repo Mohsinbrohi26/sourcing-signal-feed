@@ -1,15 +1,15 @@
 {
- "asOf": "2026-12-15T18:51:31Z",
+ "asOf": "2026-12-16T06:50:32Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Brent falls 2.3% to four-month low",
-   "effect": "Fuel costs may ease",
-   "source": "Reuters via WNCY",
-   "date": "2026-12-15",
-   "url": "https://wncy.com/2026/12/15/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats/"
+   "cause": "Brent up 1% to US$84 after 4-mth low",
+   "effect": "Fuel relief may stall",
+   "source": "Reuters via Business Recorder",
+   "date": "2026-12-16",
+   "url": "https://www.brecorder.com/news/40453873/oil-rebounds-on-us-inventory-draw-shipping-tensions"
   },
   {
    "force": "economy",
@@ -25,41 +25,41 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "LNG tanker struck in Hormuz: UKMTO",
-   "effect": "Watch gas and freight costs",
-   "source": "Reuters via WNCY",
-   "date": "2026-12-15",
-   "url": "https://wncy.com/2026/12/15/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats/"
+   "cause": "Drone hits tanker near Iraq port",
+   "effect": "Watch fuel, freight costs",
+   "source": "Reuters via Business Recorder",
+   "date": "2026-12-16",
+   "url": "https://www.brecorder.com/news/40453873/oil-rebounds-on-us-inventory-draw-shipping-tensions"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Australia",
-   "cause": "PM, France discuss EU trade deal",
+   "cause": "PM: EU trade pact signing early 2027",
    "effect": "EU import duties may ease",
    "source": "ABC",
-   "date": "2026-12-15",
-   "url": "https://www.abc.net.au/news/2026-12-15/federal-politics-live-blog-albanese-trump/107500250"
+   "date": "2026-12-16",
+   "url": "https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198"
   },
   {
    "force": "climate",
    "label": "Climate change",
    "place": "Global",
-   "cause": "NOAA cuts record El Nino odds to 25%",
-   "effect": "Watch grain, crop supply",
-   "source": "ABC",
+   "cause": "BNEF: drought shrinking palm stocks",
+   "effect": "Watch edible oil costs",
+   "source": "Grain Central",
    "date": "2026-12-15",
-   "url": "https://www.abc.net.au/news/2026-12-15/humid-heat-flagged-as-major-risk-in-state-of-the-climate-report/107447866"
+   "url": "https://www.graincentral.com/markets/daily-market-wire-15-december-2026/"
   },
   {
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "BoM: southern cool-season rain down",
-   "effect": "Winter crop risk may grow",
-   "source": "Bureau of Meteorology",
+   "cause": "Heat, storms interrupt WA harvest",
+   "effect": "Watch WA grain quality",
+   "source": "Grain Central",
    "date": "2026-12-15",
-   "url": "https://www.bom.gov.au/news-and-media/state-of-the-climate-2026-report"
+   "url": "https://www.graincentral.com/news/cbh-receivals-pass-18-6mt-as-harvest-winds-down/"
   },
   {
    "force": "technology",
@@ -85,21 +85,21 @@
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "US, India sign interim trade deal",
-   "effect": "Watch Indian supply costs",
-   "source": "Reuters via Business Recorder",
+   "cause": "US eyes short China truce extension",
+   "effect": "Watch tariffs past 10 Jan",
+   "source": "Reuters via WHBL",
    "date": "2026-12-15",
-   "url": "https://brecorder.com/news/40453693/trump-signs-trade-deal-with-india-tariff-details-pending"
+   "url": "https://whbl.com/2026/12/15/us-trade-chief-eyes-short-term-china-truce-extension-ahead-of-trump-xi-dinner/"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Australia",
-   "cause": "Faster ACCC cyber waivers from Tues",
-   "effect": "Firms may team up on supply",
+   "cause": "PM calls national cabinet on cyber",
+   "effect": "New cyber rules may follow",
    "source": "ABC",
-   "date": "2026-12-14",
-   "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+   "date": "2026-12-16",
+   "url": "https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198"
   }
  ]
 }
