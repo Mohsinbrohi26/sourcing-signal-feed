@@ -1,35 +1,35 @@
 {
- "asOf": "2026-12-16T18:51:15Z",
+ "asOf": "2026-12-17T06:46:36Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Brent up 1.9% to US$84.71, off lows",
-   "effect": "Fuel relief may stall",
+   "cause": "Brent up 3.6% to US$86.18 a barrel",
+   "effect": "Fuel, freight costs may rise",
    "source": "Reuters via Euronext",
    "date": "2026-12-16",
-   "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-more-1-remain-near-four-month-lows"
+   "url": "https://live.euronext.com/en/financial-news/oil-settles-3-higher-surprise-us-crude-draw-middle-east-tanker-attacks"
   },
   {
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "A$ slips 0.2% to 64.26 US cents",
-   "effect": "Imports cost more in A$",
+   "cause": "Jobless rate eases to 4.8% in Nov",
+   "effect": "Rate cut looks unlikely",
    "source": "ABC",
-   "date": "2026-12-16",
-   "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
+   "date": "2026-12-17",
+   "url": "https://www.abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "UKMTO: 4 ships attacked near Hormuz",
+   "cause": "Drones hit 2 tankers near Basra port",
    "effect": "Watch fuel, freight costs",
-   "source": "ABC News (US)",
-   "date": "2026-12-15",
-   "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+   "source": "Reuters via Euronext",
+   "date": "2026-12-16",
+   "url": "https://live.euronext.com/en/financial-news/oil-settles-3-higher-surprise-us-crude-draw-middle-east-tanker-attacks"
   },
   {
    "force": "geopolitics",
@@ -45,11 +45,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Global",
-   "cause": "BNEF: drought shrinking palm stocks",
-   "effect": "Watch edible oil costs",
+   "cause": "Analyst cuts Brazil soy 1Mt on heat",
+   "effect": "Watch soy, veg oil costs",
    "source": "Grain Central",
-   "date": "2026-12-15",
-   "url": "https://www.graincentral.com/markets/daily-market-wire-15-december-2026/"
+   "date": "2026-12-16",
+   "url": "https://www.graincentral.com/markets/daily-market-wire-16-december-2026/"
   },
   {
    "force": "climate",
@@ -65,31 +65,31 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "China: US open to more chip sales",
-   "effect": "Watch electronics supply",
+   "cause": "TSMC plans US$22.6bn Texas chip fab",
+   "effect": "Chip supply may diversify",
    "source": "ABC",
-   "date": "2026-12-16",
-   "url": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932"
+   "date": "2026-12-17",
+   "url": "https://www.abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths online out until new year",
-   "effect": "Watch supplier orders",
+   "cause": "Woolworths recovery: many months",
+   "effect": "Supplier orders disrupted",
    "source": "ABC",
-   "date": "2026-12-16",
-   "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
+   "date": "2026-12-17",
+   "url": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "US-China truce still ends 10 Jan",
-   "effect": "Watch tariffs past 10 Jan",
+   "cause": "US Senate passes China car ban bill",
+   "effect": "Watch US-China trade risk",
    "source": "ABC",
-   "date": "2026-12-16",
-   "url": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932"
+   "date": "2026-12-17",
+   "url": "https://www.abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740"
   },
   {
    "force": "regulations",
