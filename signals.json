@@ -1,15 +1,15 @@
 {
- "asOf": "2026-12-17T06:46:36Z",
+ "asOf": "2026-12-17T18:52:15Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Brent up 3.6% to US$86.18 a barrel",
-   "effect": "Fuel, freight costs may rise",
-   "source": "Reuters via Euronext",
-   "date": "2026-12-16",
-   "url": "https://live.euronext.com/en/financial-news/oil-settles-3-higher-surprise-us-crude-draw-middle-east-tanker-attacks"
+   "cause": "ECB lifts rates 0.25pt; BoE holds 4%",
+   "effect": "Euro-priced imports may rise",
+   "source": "Reuters via Yahoo Finance",
+   "date": "2026-12-17",
+   "url": "https://finance.yahoo.com/economy/policy/articles/boe-rate-pause-ecb-hike-173309819.html"
   },
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Drones hit 2 tankers near Basra port",
+   "cause": "Iran hits at least 8 tankers in 24h",
    "effect": "Watch fuel, freight costs",
-   "source": "Reuters via Euronext",
-   "date": "2026-12-16",
-   "url": "https://live.euronext.com/en/financial-news/oil-settles-3-higher-surprise-us-crude-draw-middle-east-tanker-attacks"
+   "source": "Reuters via gCaptain",
+   "date": "2026-12-17",
+   "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/"
   },
   {
    "force": "geopolitics",
@@ -85,11 +85,11 @@
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "US Senate passes China car ban bill",
+   "cause": "Congress passes China car ban bill",
    "effect": "Watch US-China trade risk",
-   "source": "ABC",
+   "source": "Reuters via Yahoo Finance",
    "date": "2026-12-17",
-   "url": "https://www.abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740"
+   "url": "https://finance.yahoo.com/news/us-house-votes-overwhelmingly-approve-172311194.html"
   },
   {
    "force": "regulations",
