@@ -1,35 +1,35 @@
 {
- "asOf": "2026-12-17T18:52:15Z",
+ "asOf": "2026-12-18T06:52:03Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "ECB lifts rates 0.25pt; BoE holds 4%",
-   "effect": "Euro-priced imports may rise",
-   "source": "Reuters via Yahoo Finance",
-   "date": "2026-12-17",
-   "url": "https://finance.yahoo.com/economy/policy/articles/boe-rate-pause-ecb-hike-173309819.html"
+   "cause": "Bank of Japan lifts rate to 1.5%",
+   "effect": "Yen-priced imports may rise",
+   "source": "ABC",
+   "date": "2026-12-18",
+   "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
   },
   {
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "Jobless rate eases to 4.8% in Nov",
-   "effect": "Rate cut looks unlikely",
+   "cause": "A$ down about 9% on US$ since Oct",
+   "effect": "US$-priced imports cost more",
    "source": "ABC",
-   "date": "2026-12-17",
-   "url": "https://www.abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740"
+   "date": "2026-12-18",
+   "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Iran hits at least 8 tankers in 24h",
+   "cause": "Oil on track for 5% weekly gain",
    "effect": "Watch fuel, freight costs",
-   "source": "Reuters via gCaptain",
-   "date": "2026-12-17",
-   "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/"
+   "source": "Reuters via Business Recorder",
+   "date": "2026-12-18",
+   "url": "https://www.brecorder.com/news/40454232/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium"
   },
   {
    "force": "geopolitics",
@@ -45,11 +45,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Global",
-   "cause": "Analyst cuts Brazil soy 1Mt on heat",
+   "cause": "Brazil crops: dry north, wet south",
    "effect": "Watch soy, veg oil costs",
    "source": "Grain Central",
-   "date": "2026-12-16",
-   "url": "https://www.graincentral.com/markets/daily-market-wire-16-december-2026/"
+   "date": "2026-12-17",
+   "url": "https://www.graincentral.com/markets/daily-market-wire-17-december-2026/"
   },
   {
    "force": "climate",
@@ -65,41 +65,41 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "TSMC plans US$22.6bn Texas chip fab",
-   "effect": "Chip supply may diversify",
+   "cause": "AI data-centre spend seen up ~50%",
+   "effect": "Chip, power costs may rise",
    "source": "ABC",
-   "date": "2026-12-17",
-   "url": "https://www.abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740"
+   "date": "2026-12-18",
+   "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths recovery: many months",
-   "effect": "Supplier orders disrupted",
+   "cause": "Coles Nov hack likely used AI: ABC",
+   "effect": "Watch supplier cyber risk",
    "source": "ABC",
-   "date": "2026-12-17",
-   "url": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074"
+   "date": "2026-12-18",
+   "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "Congress passes China car ban bill",
-   "effect": "Watch US-China trade risk",
-   "source": "Reuters via Yahoo Finance",
+   "cause": "China, US aim to extend trade truce",
+   "effect": "Rare earth supply risk eases",
+   "source": "Reuters via WTBX",
    "date": "2026-12-17",
-   "url": "https://finance.yahoo.com/news/us-house-votes-overwhelmingly-approve-172311194.html"
+   "url": "https://wtbx.com/2026/12/17/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says/"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Australia",
-   "cause": "COFCO units fined A$15m over wheat",
-   "effect": "Wheat pricing under scrutiny",
+   "cause": "Veg supplier fined $12m: price fix",
+   "effect": "Produce prices in spotlight",
    "source": "ABC",
-   "date": "2026-12-16",
-   "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
+   "date": "2026-12-18",
+   "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
   }
  ]
 }
