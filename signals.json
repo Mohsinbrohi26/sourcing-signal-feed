@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-18T06:52:11Z",
+ "asOf": "2026-12-18T18:52:06Z",
  "items": [
   {
    "force": "economy",
@@ -15,8 +15,8 @@
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "A$ down about 9% on US$ since Oct",
-   "effect": "US$-priced imports cost more",
+   "cause": "A$ up 0.3% to 64.65 US cents",
+   "effect": "US$ import costs ease a bit",
    "source": "ABC",
    "date": "2026-12-18",
    "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
@@ -55,27 +55,27 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "BoM: 10-50mm rain in south-west WA",
-   "effect": "Watch WA harvest, quality",
-   "source": "Bureau of Meteorology via Sheep Central",
-   "date": "2026-12-16",
-   "url": "https://www.sheepcentral.com/bom-weekly-rainfall-update-15-december-2026-outlook/"
+   "cause": "GIWA trims WA crop est. to 23.03Mt",
+   "effect": "Watch WA grain quality",
+   "source": "Grain Central",
+   "date": "2026-12-18",
+   "url": "https://www.graincentral.com/news/giwa-trims-estimate-to-23-03mt-as-wa-harvest-nears-end/"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "AI data-centre spend seen up ~50%",
-   "effect": "Chip, power costs may rise",
-   "source": "ABC",
-   "date": "2026-12-18",
-   "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
+   "cause": "Cyber attack halts Orlen gas trade",
+   "effect": "Watch energy supplier risk",
+   "source": "Reuters via The Star",
+   "date": "2026-12-17",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/poland039s-orlen-hit-by-cyberattack-halts-gas-trading"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Coles Nov hack likely used AI: ABC",
+   "cause": "Woolworths still short after hacks",
    "effect": "Watch supplier cyber risk",
    "source": "ABC",
    "date": "2026-12-18",
