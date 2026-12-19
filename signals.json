@@ -1,15 +1,15 @@
 {
- "asOf": "2026-12-18T18:52:06Z",
+ "asOf": "2026-12-19T06:52:29Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Bank of Japan lifts rate to 1.5%",
-   "effect": "Yen-priced imports may rise",
-   "source": "ABC",
+   "cause": "ECB lifts rate 0.25pt to 2.75%",
+   "effect": "Euro-priced imports may rise",
+   "source": "Grain Central",
    "date": "2026-12-18",
-   "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
+   "url": "https://www.graincentral.com/markets/daily-market-wire-18-december-2026/"
   },
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Oil on track for 5% weekly gain",
+   "cause": "Tanker attacks: Brent up 6% in week",
    "effect": "Watch fuel, freight costs",
-   "source": "Reuters via Business Recorder",
+   "source": "Reuters via Lufkin Daily News",
    "date": "2026-12-18",
-   "url": "https://www.brecorder.com/news/40454232/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium"
+   "url": "https://lufkindailynews.com/news_reuters/business/oil-set-for-weekly-gain-on-middle-east-tanker-attacks/article_45ec7c55-7dbf-5e1a-89c8-97c9ae562b0f.html"
   },
   {
    "force": "geopolitics",
@@ -45,21 +45,21 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Global",
-   "cause": "Brazil crops: dry north, wet south",
-   "effect": "Watch soy, veg oil costs",
+   "cause": "El Nino: 79% odds stays very strong",
+   "effect": "Watch grain, palm oil costs",
    "source": "Grain Central",
-   "date": "2026-12-17",
-   "url": "https://www.graincentral.com/markets/daily-market-wire-17-december-2026/"
+   "date": "2026-12-18",
+   "url": "https://www.graincentral.com/markets/daily-market-wire-18-december-2026/"
   },
   {
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "GIWA trims WA crop est. to 23.03Mt",
-   "effect": "Watch WA grain quality",
-   "source": "Grain Central",
-   "date": "2026-12-18",
-   "url": "https://www.graincentral.com/news/giwa-trims-estimate-to-23-03mt-as-wa-harvest-nears-end/"
+   "cause": "Heatwave: up to 16C above average",
+   "effect": "Watch fire risk, harvest",
+   "source": "ABC",
+   "date": "2026-12-19",
+   "url": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050"
   },
   {
    "force": "technology",
@@ -75,11 +75,11 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths still short after hacks",
-   "effect": "Watch supplier cyber risk",
+   "cause": "Coles hack hit distribution centres",
+   "effect": "Watch delivery delays",
    "source": "ABC",
    "date": "2026-12-18",
-   "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
+   "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"
   },
   {
    "force": "regulations",
