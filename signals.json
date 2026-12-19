@@ -1,15 +1,15 @@
 {
- "asOf": "2026-12-19T06:52:29Z",
+ "asOf": "2026-12-19T18:50:46Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "ECB lifts rate 0.25pt to 2.75%",
-   "effect": "Euro-priced imports may rise",
-   "source": "Grain Central",
+   "cause": "BOJ lifts rate to 1.5%, 31-year high",
+   "effect": "Yen-priced imports may rise",
+   "source": "Reuters via Yahoo Finance",
    "date": "2026-12-18",
-   "url": "https://www.graincentral.com/markets/daily-market-wire-18-december-2026/"
+   "url": "https://finance.yahoo.com/economy/policy/articles/boj-raises-interest-rates-31-025850643.html"
   },
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Tanker attacks: Brent up 6% in week",
+   "cause": "Tanker attacks lift Brent to US$90",
    "effect": "Watch fuel, freight costs",
-   "source": "Reuters via Lufkin Daily News",
+   "source": "Reuters via SRN News",
    "date": "2026-12-18",
-   "url": "https://lufkindailynews.com/news_reuters/business/oil-set-for-weekly-gain-on-middle-east-tanker-attacks/article_45ec7c55-7dbf-5e1a-89c8-97c9ae562b0f.html"
+   "url": "https://srnnews.com/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/"
   },
   {
    "force": "geopolitics",
