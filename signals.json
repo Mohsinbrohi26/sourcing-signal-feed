@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-20T06:51:40Z",
+ "asOf": "2026-12-20T18:51:03Z",
  "items": [
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "8 tankers hit in a day; Brent US$90",
+   "cause": "Tanker hit; Basra oil pumping paused",
    "effect": "Watch fuel, freight costs",
-   "source": "Reuters via AOL",
-   "date": "2026-12-18",
-   "url": "https://www.aol.com/articles/oil-slips-middle-east-tanker-014907000.html"
+   "source": "Euronews",
+   "date": "2026-12-20",
+   "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
   },
   {
    "force": "geopolitics",
