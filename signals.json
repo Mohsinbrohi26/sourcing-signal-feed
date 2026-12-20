@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19T18:50:46Z",
+ "asOf": "2026-12-20T06:51:40Z",
  "items": [
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Tanker attacks lift Brent to US$90",
+   "cause": "8 tankers hit in a day; Brent US$90",
    "effect": "Watch fuel, freight costs",
-   "source": "Reuters via SRN News",
+   "source": "Reuters via AOL",
    "date": "2026-12-18",
-   "url": "https://srnnews.com/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/"
+   "url": "https://www.aol.com/articles/oil-slips-middle-east-tanker-014907000.html"
   },
   {
    "force": "geopolitics",
@@ -55,11 +55,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "Heatwave: up to 16C above average",
-   "effect": "Watch fire risk, harvest",
+   "cause": "Dry WA crop 23m t, down from 27m",
+   "effect": "Grain supply still solid",
    "source": "ABC",
-   "date": "2026-12-19",
-   "url": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050"
+   "date": "2026-12-20",
+   "url": "https://www.abc.net.au/news/2026-12-20/turbulent-year-for-farming-in-wa/107503320"
   },
   {
    "force": "technology",
@@ -75,11 +75,11 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Coles hack hit distribution centres",
-   "effect": "Watch delivery delays",
+   "cause": "Cyber wave: 60+ organisations hit",
+   "effect": "Watch supplier outages",
    "source": "ABC",
-   "date": "2026-12-18",
-   "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"
+   "date": "2026-12-20",
+   "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
   },
   {
    "force": "regulations",
@@ -95,11 +95,11 @@
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Australia",
-   "cause": "Veg supplier fined $12m: price fix",
-   "effect": "Produce prices in spotlight",
+   "cause": "Fuel stock rules to lift in 2027",
+   "effect": "Safer supply; watch cost",
    "source": "ABC",
-   "date": "2026-12-18",
-   "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
+   "date": "2026-12-19",
+   "url": "https://www.abc.net.au/news/2026-12-19/fuel-secure-christmas-mso-lift-july/107519866"
   }
  ]
 }
