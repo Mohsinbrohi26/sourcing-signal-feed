@@ -1,35 +1,35 @@
 {
- "asOf": "2026-12-20T18:51:03Z",
+ "asOf": "2026-12-21T06:50:26Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "BOJ lifts rate to 1.5%, 31-year high",
-   "effect": "Yen-priced imports may rise",
-   "source": "Reuters via Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/economy/policy/articles/boj-raises-interest-rates-31-025850643.html"
+   "cause": "Markets price 2 more US hikes: 2027",
+   "effect": "Watch A$ and US$ import cost",
+   "source": "ABC",
+   "date": "2026-12-21",
+   "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
   },
   {
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "A$ up 0.3% to 64.65 US cents",
-   "effect": "US$ import costs ease a bit",
+   "cause": "A$ steady at 64.60 US cents",
+   "effect": "US$ import costs hold",
    "source": "ABC",
-   "date": "2026-12-18",
-   "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
+   "date": "2026-12-21",
+   "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Tanker hit; Basra oil pumping paused",
+   "cause": "Saudi port, ships hit; Brent US$90+",
    "effect": "Watch fuel, freight costs",
-   "source": "Euronews",
-   "date": "2026-12-20",
-   "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+   "source": "Bloomberg via Energy Connects",
+   "date": "2026-12-21",
+   "url": "https://www.energyconnects.com/news/oil/2026/december/oil-extends-climb-as-vessels-and-saudi-port-targeted-in-mideast/"
   },
   {
    "force": "geopolitics",
@@ -55,11 +55,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "Dry WA crop 23m t, down from 27m",
-   "effect": "Grain supply still solid",
+   "cause": "SA: catastrophic fire danger Tuesday",
+   "effect": "Watch harvest, road freight",
    "source": "ABC",
-   "date": "2026-12-20",
-   "url": "https://www.abc.net.au/news/2026-12-20/turbulent-year-for-farming-in-wa/107503320"
+   "date": "2026-12-21",
+   "url": "https://www.abc.net.au/news/2026-12-21/adelaide-highest-temperature-since-january/107522708"
   },
   {
    "force": "technology",
@@ -75,11 +75,11 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Cyber wave: 60+ organisations hit",
+   "cause": "Cyber wave: 90+ organisations hit",
    "effect": "Watch supplier outages",
-   "source": "ABC",
-   "date": "2026-12-20",
-   "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
+   "source": "AFP via Taipei Times",
+   "date": "2026-12-21",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869827"
   },
   {
    "force": "regulations",
