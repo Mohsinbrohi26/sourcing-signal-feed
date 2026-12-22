@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-22T06:46:09Z",
+ "asOf": "2026-12-22T18:51:09Z",
  "items": [
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Two ships hit in Hormuz; Brent US$90",
+   "cause": "Iran: 4 tankers on fire; Brent US$93",
    "effect": "Watch fuel, freight costs",
-   "source": "Reuters via Business Recorder",
-   "date": "2026-12-22",
-   "url": "https://www.brecorder.com/news/40454754/oil-prices-inch-down-as-rising-supply-in-middle-east-offsets-shipping-risks"
+   "source": "Reuters via The Korea Times",
+   "date": "2026-12-23",
+   "url": "https://www.koreatimes.co.kr/world/20261223/oil-prices-jump-3-on-escalating-middle-east-attacks"
   },
   {
    "force": "geopolitics",
@@ -55,31 +55,31 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "Eyre, Yorke: catastrophic fire risk",
-   "effect": "Watch harvest, road freight",
+   "cause": "Fires in SA, Vic, Tas after 40C heat",
+   "effect": "Watch road freight delays",
    "source": "ABC",
    "date": "2026-12-22",
-   "url": "https://www.abc.net.au/news/2026-12-22/national-weather-wrap-high-fire-danger-south-east-heatwave/107525070"
+   "url": "https://www.abc.net.au/news/2026-12-22/cold-front-ends-heatwave-weather-forecast-cooler-temperatures/107526772"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "Report: China weighs chip curb reply",
-   "effect": "Chip supply risk; watch",
-   "source": "Reuters via WHBL",
-   "date": "2026-12-21",
-   "url": "https://whbl.com/2026/12/21/china-summons-chipmakers-over-threat-from-new-us-export-controls-ft-reports/"
+   "cause": "US House passes China chip curb bill",
+   "effect": "Not law yet; watch chips",
+   "source": "ABC",
+   "date": "2026-12-22",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/bushfires-cyber-attacks-and-ai-chip-law-abc-news-top-stories/107529780"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Cyber attacks hit 50+ big businesses",
-   "effect": "Watch supplier outages",
+   "cause": "Cyber wave: leaders say do not hoard",
+   "effect": "Watch grocery supply gaps",
    "source": "ABC",
    "date": "2026-12-22",
-   "url": "https://www.abc.net.au/news/2026-12-22/national-cabinet-cyber-attacks-artificial-intelligence/107524604"
+   "url": "https://www.abc.net.au/news/2026-12-22/criminals-cyber-attacks-stockpile-supermarkets-albanese/107528032"
   },
   {
    "force": "regulations",
