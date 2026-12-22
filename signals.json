@@ -1,35 +1,35 @@
 {
- "asOf": "2026-12-21T18:51:22Z",
+ "asOf": "2026-12-22T06:46:09Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Markets price 2 more US hikes: 2027",
-   "effect": "Watch A$ and US$ import cost",
+   "cause": "US 10-year bond yield at 5.02%",
+   "effect": "Watch A$, US$ import costs",
    "source": "ABC",
-   "date": "2026-12-21",
-   "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+   "date": "2026-12-22",
+   "url": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
   },
   {
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "A$ steady at 64.60 US cents",
-   "effect": "US$ import costs hold",
+   "cause": "RBA minutes: rates may go up or down",
+   "effect": "Watch A$ and finance costs",
    "source": "ABC",
-   "date": "2026-12-21",
-   "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+   "date": "2026-12-22",
+   "url": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Tanker attacks spike; Brent US$90",
+   "cause": "Two ships hit in Hormuz; Brent US$90",
    "effect": "Watch fuel, freight costs",
    "source": "Reuters via Business Recorder",
-   "date": "2026-12-21",
-   "url": "https://www.brecorder.com/news/40454580/oil-prices-stable-as-caution-remains-over-middle-east-backdrop"
+   "date": "2026-12-22",
+   "url": "https://www.brecorder.com/news/40454754/oil-prices-inch-down-as-rising-supply-in-middle-east-offsets-shipping-risks"
   },
   {
    "force": "geopolitics",
@@ -55,41 +55,41 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "SA: catastrophic fire danger Tuesday",
+   "cause": "Eyre, Yorke: catastrophic fire risk",
    "effect": "Watch harvest, road freight",
    "source": "ABC",
-   "date": "2026-12-21",
-   "url": "https://www.abc.net.au/news/2026-12-21/adelaide-highest-temperature-since-january/107522708"
+   "date": "2026-12-22",
+   "url": "https://www.abc.net.au/news/2026-12-22/national-weather-wrap-high-fire-danger-south-east-heatwave/107525070"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "Korea: 68 big-firm hacks in 15 days",
-   "effect": "Watch battery, parts supply",
-   "source": "Yonhap via The Korea Herald",
-   "date": "2026-12-20",
-   "url": "https://www.koreaherald.com/article/10975058"
+   "cause": "Report: China weighs chip curb reply",
+   "effect": "Chip supply risk; watch",
+   "source": "Reuters via WHBL",
+   "date": "2026-12-21",
+   "url": "https://whbl.com/2026/12/21/china-summons-chipmakers-over-threat-from-new-us-export-controls-ft-reports/"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Cyber wave: 90+ organisations hit",
+   "cause": "Cyber attacks hit 50+ big businesses",
    "effect": "Watch supplier outages",
-   "source": "AFP via Taipei Times",
-   "date": "2026-12-21",
-   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869827"
+   "source": "ABC",
+   "date": "2026-12-22",
+   "url": "https://www.abc.net.au/news/2026-12-22/national-cabinet-cyber-attacks-artificial-intelligence/107524604"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "China, US aim to extend trade truce",
-   "effect": "Rare earth risk may ease",
-   "source": "Reuters via WTBX",
-   "date": "2026-12-17",
-   "url": "https://wtbx.com/2026/12/17/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says/"
+   "cause": "EU takes China dairy duties to WTO",
+   "effect": "Watch cheese, cream trade",
+   "source": "Eunews",
+   "date": "2026-12-21",
+   "url": "https://www.eunews.it/en/2026/12/21/chinese-tariffs-on-european-dairy-products-the-european-commission-launches-a-wto-dispute/"
   },
   {
    "force": "regulations",
