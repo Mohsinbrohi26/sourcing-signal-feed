@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23T06:53:11Z",
+ "asOf": "2026-12-23T18:50:48Z",
  "items": [
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Iran: 4 tankers on fire; Brent US$93",
-   "effect": "Watch fuel, freight costs",
-   "source": "Reuters via The Korea Times",
+   "cause": "Brent -3.6% as US holds off on Iran",
+   "effect": "Fuel relief may not last",
+   "source": "Investing.com via Yahoo Finance",
    "date": "2026-12-23",
-   "url": "https://www.koreatimes.co.kr/world/20261223/oil-prices-jump-3-on-escalating-middle-east-attacks"
+   "url": "https://finance.yahoo.com/energy/articles/oil-steadies-3-jump-middle-015613754.html"
   },
   {
    "force": "geopolitics",
@@ -45,11 +45,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Global",
-   "cause": "WMO: El Nino to peak around January",
-   "effect": "Watch palm oil, grain costs",
-   "source": "World Meteorological Organization",
-   "date": "2026-12-22",
-   "url": "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
+   "cause": "India wheat area down 6.7%; El Nino",
+   "effect": "Wheat prices may lift",
+   "source": "Reuters via Business Standard",
+   "date": "2026-12-23",
+   "url": "https://business-standard.com/amp/industry/agriculture/india-s-wheat-area-set-for-biggest-drop-in-26-years-as-sowing-nears-end-126122300234_1.html"
   },
   {
    "force": "climate",
@@ -75,21 +75,21 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "ASIC shuts online services to 4 Jan",
-   "effect": "Precaution; checks may slow",
+   "cause": "Woolworths online offline into 2027",
+   "effect": "Grocery supply gaps persist",
    "source": "ABC",
    "date": "2026-12-23",
-   "url": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722"
+   "url": "https://www.abc.net.au/news/2026-12-23/coles-sales-boost-as-woolworths-struggles-to-recover/107527820"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "EU deforestation rule starts 30 Dec",
-   "effect": "Watch palm, cocoa, coffee",
-   "source": "Agence Europe",
-   "date": "2026-12-21",
-   "url": "https://agenceurope.eu/en/bulletin/article/14008/23/eu-deforestation-regulation-to-apply-from-30-december"
+   "cause": "China weighs rare earth export ban",
+   "effect": "Not decided; watch magnets",
+   "source": "Reuters via EUobserver",
+   "date": "2026-12-23",
+   "url": "https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in/"
   },
   {
    "force": "regulations",
