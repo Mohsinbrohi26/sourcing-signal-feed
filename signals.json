@@ -1,25 +1,25 @@
 {
- "asOf": "2026-12-22T18:51:09Z",
+ "asOf": "2026-12-23T06:53:11Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "US 10-year bond yield at 5.02%",
+   "cause": "US 10-year yield 5.03%; Nasdaq -1.1%",
    "effect": "Watch A$, US$ import costs",
    "source": "ABC",
-   "date": "2026-12-22",
-   "url": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+   "date": "2026-12-23",
+   "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
   },
   {
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "RBA minutes: rates may go up or down",
-   "effect": "Watch A$ and finance costs",
+   "cause": "A$ eases to 64.86 US cents",
+   "effect": "US$ imports cost a bit more",
    "source": "ABC",
-   "date": "2026-12-22",
-   "url": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+   "date": "2026-12-23",
+   "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
   },
   {
    "force": "geopolitics",
@@ -45,61 +45,61 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Global",
-   "cause": "El Nino: 79% odds stays very strong",
-   "effect": "Watch grain, palm oil costs",
-   "source": "Grain Central",
-   "date": "2026-12-18",
-   "url": "https://www.graincentral.com/markets/daily-market-wire-18-december-2026/"
+   "cause": "WMO: El Nino to peak around January",
+   "effect": "Watch palm oil, grain costs",
+   "source": "World Meteorological Organization",
+   "date": "2026-12-22",
+   "url": "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
   },
   {
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "Fires in SA, Vic, Tas after 40C heat",
-   "effect": "Watch road freight delays",
+   "cause": "Qld: tropical low, 25% cyclone risk",
+   "effect": "Watch north Qld freight",
    "source": "ABC",
-   "date": "2026-12-22",
-   "url": "https://www.abc.net.au/news/2026-12-22/cold-front-ends-heatwave-weather-forecast-cooler-temperatures/107526772"
+   "date": "2026-12-23",
+   "url": "https://www.abc.net.au/news/2026-12-23/bureau-of-meteorology-forecasts-storms-and-tropical-low/107528688"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "US House passes China chip curb bill",
+   "cause": "US chip curb bill may face veto",
    "effect": "Not law yet; watch chips",
    "source": "ABC",
-   "date": "2026-12-22",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/bushfires-cyber-attacks-and-ai-chip-law-abc-news-top-stories/107529780"
+   "date": "2026-12-23",
+   "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Cyber wave: leaders say do not hoard",
-   "effect": "Watch grocery supply gaps",
+   "cause": "ASIC shuts online services to 4 Jan",
+   "effect": "Precaution; checks may slow",
    "source": "ABC",
-   "date": "2026-12-22",
-   "url": "https://www.abc.net.au/news/2026-12-22/criminals-cyber-attacks-stockpile-supermarkets-albanese/107528032"
+   "date": "2026-12-23",
+   "url": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "EU takes China dairy duties to WTO",
-   "effect": "Watch cheese, cream trade",
-   "source": "Eunews",
+   "cause": "EU deforestation rule starts 30 Dec",
+   "effect": "Watch palm, cocoa, coffee",
+   "source": "Agence Europe",
    "date": "2026-12-21",
-   "url": "https://www.eunews.it/en/2026/12/21/chinese-tariffs-on-european-dairy-products-the-european-commission-launches-a-wto-dispute/"
+   "url": "https://agenceurope.eu/en/bulletin/article/14008/23/eu-deforestation-regulation-to-apply-from-30-december"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Australia",
-   "cause": "Fuel stock rules to lift in 2027",
-   "effect": "Safer supply; watch cost",
+   "cause": "ACCC: producer gas for 2027 down 9%",
+   "effect": "Gas costs may ease in 2027",
    "source": "ABC",
-   "date": "2026-12-19",
-   "url": "https://www.abc.net.au/news/2026-12-19/fuel-secure-christmas-mso-lift-july/107519866"
+   "date": "2026-12-23",
+   "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
   }
  ]
 }
