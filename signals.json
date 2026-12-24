@@ -1,15 +1,15 @@
 {
- "asOf": "2026-12-24T06:52:27Z",
+ "asOf": "2026-12-24T18:52:19Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "US core inflation 3.4%; Fed may hike",
+   "cause": "Markets price in US rate rise in Jan",
    "effect": "Watch A$, US$ import costs",
-   "source": "ABC (Reuters data)",
+   "source": "Reuters via Business Recorder",
    "date": "2026-12-24",
-   "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
+   "url": "https://www.brecorder.com/news/40455183/wall-street-rises-on-trade-optimism-megacap-gains-ahead-of-christmas"
   },
   {
    "force": "economy",
@@ -45,11 +45,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Global",
-   "cause": "India wheat area down 6.7%; El Nino",
-   "effect": "Wheat prices may lift",
-   "source": "Reuters via Business Standard",
-   "date": "2026-12-23",
-   "url": "https://business-standard.com/amp/industry/agriculture/india-s-wheat-area-set-for-biggest-drop-in-26-years-as-sowing-nears-end-126122300234_1.html"
+   "cause": "Brazil heat forecast firms soybeans",
+   "effect": "Oilseed, meal costs may rise",
+   "source": "Reuters via Business Recorder",
+   "date": "2026-12-24",
+   "url": "https://www.brecorder.com/news/40455149/soybeans-firm-on-track-for-third-weekly-gain-wheat-eases"
   },
   {
    "force": "climate",
