@@ -1,35 +1,35 @@
 {
- "asOf": "2026-12-23T18:50:48Z",
+ "asOf": "2026-12-24T06:52:27Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "US 10-year yield 5.03%; Nasdaq -1.1%",
+   "cause": "US core inflation 3.4%; Fed may hike",
    "effect": "Watch A$, US$ import costs",
-   "source": "ABC",
-   "date": "2026-12-23",
-   "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+   "source": "ABC (Reuters data)",
+   "date": "2026-12-24",
+   "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
   },
   {
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "A$ eases to 64.86 US cents",
-   "effect": "US$ imports cost a bit more",
+   "cause": "A$ steady near 65 US cents",
+   "effect": "US$ import costs hold",
    "source": "ABC",
-   "date": "2026-12-23",
-   "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+   "date": "2026-12-24",
+   "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Brent -3.6% as US holds off on Iran",
-   "effect": "Fuel relief may not last",
-   "source": "Investing.com via Yahoo Finance",
-   "date": "2026-12-23",
-   "url": "https://finance.yahoo.com/energy/articles/oil-steadies-3-jump-middle-015613754.html"
+   "cause": "Brent falls over 3% to near US$90",
+   "effect": "Fuel costs may ease; watch",
+   "source": "ABC",
+   "date": "2026-12-24",
+   "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
   },
   {
    "force": "geopolitics",
@@ -55,11 +55,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "Qld: tropical low, 25% cyclone risk",
+   "cause": "Qld low: 25-35% cyclone risk",
    "effect": "Watch north Qld freight",
    "source": "ABC",
-   "date": "2026-12-23",
-   "url": "https://www.abc.net.au/news/2026-12-23/bureau-of-meteorology-forecasts-storms-and-tropical-low/107528688"
+   "date": "2026-12-24",
+   "url": "https://www.abc.net.au/news/2026-12-24/fresher-feel-for-south-east-qld-this-christmas/107529006"
   },
   {
    "force": "technology",
@@ -75,31 +75,31 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths online offline into 2027",
-   "effect": "Grocery supply gaps persist",
+   "cause": "ASIC online services off to 4 Jan",
+   "effect": "Supplier checks may be slow",
    "source": "ABC",
-   "date": "2026-12-23",
-   "url": "https://www.abc.net.au/news/2026-12-23/coles-sales-boost-as-woolworths-struggles-to-recover/107527820"
+   "date": "2026-12-24",
+   "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "China weighs rare earth export ban",
-   "effect": "Not decided; watch magnets",
-   "source": "Reuters via EUobserver",
-   "date": "2026-12-23",
-   "url": "https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in/"
+   "cause": "US says China trade deal runs to Jul",
+   "effect": "Tariff shock risk eases",
+   "source": "ABC",
+   "date": "2026-12-24",
+   "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Australia",
-   "cause": "ACCC: producer gas for 2027 down 9%",
-   "effect": "Gas costs may ease in 2027",
+   "cause": "US panel backs higher lamb tariffs",
+   "effect": "Not final; watch lamb prices",
    "source": "ABC",
-   "date": "2026-12-23",
-   "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+   "date": "2026-12-24",
+   "url": "https://www.abc.net.au/news/2026-12-24/us-trade-panel-recommends-increasing-tariffs-on-australian-lamb/107534178"
   }
  ]
 }
