@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-24T18:52:19Z",
+ "asOf": "2026-12-25T06:50:56Z",
  "items": [
   {
    "force": "economy",
@@ -55,21 +55,21 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "Qld low: 25-35% cyclone risk",
+   "cause": "Qld low: moderate cyclone risk Sat",
    "effect": "Watch north Qld freight",
    "source": "ABC",
-   "date": "2026-12-24",
-   "url": "https://www.abc.net.au/news/2026-12-24/fresher-feel-for-south-east-qld-this-christmas/107529006"
+   "date": "2026-12-25",
+   "url": "https://www.abc.net.au/news/2026-12-25/christmas-day-sunshine-qld-tropical-low-far-north/107534550"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "US chip curb bill may face veto",
+   "cause": "Trump says he'll sign chip curb bill",
    "effect": "Not law yet; watch chips",
-   "source": "ABC",
-   "date": "2026-12-23",
-   "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+   "source": "AP via PBS NewsHour",
+   "date": "2026-12-24",
+   "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
   },
   {
    "force": "technology",
@@ -85,11 +85,11 @@
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "US says China trade deal runs to Jul",
-   "effect": "Tariff shock risk eases",
-   "source": "ABC",
+   "cause": "China warns on US chip curb bill",
+   "effect": "Trade truce at risk; watch",
+   "source": "AP via PBS NewsHour",
    "date": "2026-12-24",
-   "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
+   "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
   },
   {
    "force": "regulations",
