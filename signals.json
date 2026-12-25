@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-25T06:50:56Z",
+ "asOf": "2026-12-25T18:51:58Z",
  "items": [
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Brent falls over 3% to near US$90",
-   "effect": "Fuel costs may ease; watch",
-   "source": "ABC",
+   "cause": "Two tankers attacked off Oman",
+   "effect": "Fuel, freight risk; watch",
+   "source": "Reuters via AOL",
    "date": "2026-12-24",
-   "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
+   "url": "https://www.aol.com/articles/oil-prices-drop-supply-fears-014338000.html"
   },
   {
    "force": "geopolitics",
@@ -65,11 +65,11 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "Trump says he'll sign chip curb bill",
-   "effect": "Not law yet; watch chips",
-   "source": "AP via PBS NewsHour",
-   "date": "2026-12-24",
-   "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+   "cause": "China weighs rare earth export curbs",
+   "effect": "Tech metals supply at risk",
+   "source": "Reuters via Taipei Times",
+   "date": "2026-12-25",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870061"
   },
   {
    "force": "technology",
@@ -85,11 +85,11 @@
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "China warns on US chip curb bill",
-   "effect": "Trade truce at risk; watch",
-   "source": "AP via PBS NewsHour",
-   "date": "2026-12-24",
-   "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+   "cause": "US-China trade truce extended to Jul",
+   "effect": "Tariff risk eases; watch",
+   "source": "Reuters via Taipei Times",
+   "date": "2026-12-25",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870061"
   },
   {
    "force": "regulations",
