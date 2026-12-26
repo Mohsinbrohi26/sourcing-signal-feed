@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-26T06:50:46Z",
+ "asOf": "2026-12-26T18:51:26Z",
  "items": [
   {
    "force": "economy",
@@ -65,21 +65,21 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "China weighs rare earth export curbs",
+   "cause": "US chip export bill awaits signing",
    "effect": "Tech metals supply at risk",
-   "source": "Reuters via Taipei Times",
-   "date": "2026-12-25",
-   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870061"
+   "source": "Reuters via Onmanorama",
+   "date": "2026-12-26",
+   "url": "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "ASIC online services off to 4 Jan",
-   "effect": "Supplier checks may be slow",
+   "cause": "Telstra data outage hits NSW, ACT",
+   "effect": "Being restored; minor risk",
    "source": "ABC",
-   "date": "2026-12-24",
-   "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
+   "date": "2026-12-26",
+   "url": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190"
   },
   {
    "force": "regulations",
