@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-25T18:51:58Z",
+ "asOf": "2026-12-26T06:50:46Z",
  "items": [
   {
    "force": "economy",
@@ -15,21 +15,21 @@
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "A$ steady near 65 US cents",
-   "effect": "US$ import costs hold",
+   "cause": "Boxing Day sales forecast up 3.6%",
+   "effect": "Below inflation; demand soft",
    "source": "ABC",
-   "date": "2026-12-24",
-   "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
+   "date": "2026-12-26",
+   "url": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Two tankers attacked off Oman",
+   "cause": "Tanker, tug struck off Oman: UKMTO",
    "effect": "Fuel, freight risk; watch",
-   "source": "Reuters via AOL",
+   "source": "Reuters via gCaptain",
    "date": "2026-12-24",
-   "url": "https://www.aol.com/articles/oil-prices-drop-supply-fears-014338000.html"
+   "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
   },
   {
    "force": "geopolitics",
@@ -55,11 +55,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "Qld low: moderate cyclone risk Sat",
+   "cause": "BOM: cyclone watch, far north Qld",
    "effect": "Watch north Qld freight",
-   "source": "ABC",
-   "date": "2026-12-25",
-   "url": "https://www.abc.net.au/news/2026-12-25/christmas-day-sunshine-qld-tropical-low-far-north/107534550"
+   "source": "Bureau of Meteorology",
+   "date": "2026-12-26",
+   "url": "https://www.bom.gov.au/video/severe-weather-update-tropical-cyclone-for-far-north-queensland"
   },
   {
    "force": "technology",
