@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-27T06:52:16Z",
+ "asOf": "2026-12-27T18:51:09Z",
  "items": [
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Tanker, tug struck off Oman: UKMTO",
+   "cause": "Tanker struck off Saudi's Jubail",
    "effect": "Fuel, freight risk; watch",
-   "source": "Reuters via gCaptain",
-   "date": "2026-12-24",
-   "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+   "source": "Reuters via The Pioneer",
+   "date": "2026-12-27",
+   "url": "https://dailypioneer.com/business/gulf-markets-fall-as-tanker-attacks-saudi-houthi-tensions-weigh"
   },
   {
    "force": "geopolitics",
@@ -45,11 +45,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Global",
-   "cause": "Brazil heat forecast firms soybeans",
+   "cause": "Brazil heat worry: soy up 3rd week",
    "effect": "Oilseed, meal costs may rise",
    "source": "Reuters via Business Recorder",
-   "date": "2026-12-24",
-   "url": "https://www.brecorder.com/news/40455149/soybeans-firm-on-track-for-third-weekly-gain-wheat-eases"
+   "date": "2026-12-27",
+   "url": "https://www.brecorder.com/news/40455451/soybeans-on-track-for-third-weekly-gain"
   },
   {
    "force": "climate",
@@ -85,11 +85,11 @@
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "US-China trade truce extended to Jul",
-   "effect": "Tariff risk eases; watch",
-   "source": "Reuters via Taipei Times",
-   "date": "2026-12-25",
-   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870061"
+   "cause": "China ends US probes; findings held",
+   "effect": "Trade tension risk; watch",
+   "source": "Reuters via Freedom 96.9",
+   "date": "2026-12-27",
+   "url": "https://www.freedom969.com/business/china-completes-us-trade-barrier-probes-holds-back-findings"
   },
   {
    "force": "regulations",
