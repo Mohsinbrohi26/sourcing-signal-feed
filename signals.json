@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-28T06:51:38Z",
+ "asOf": "2026-12-28T18:50:45Z",
  "items": [
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Tanker struck off Saudi's Jubail",
+   "cause": "Iran says 3 more tankers hit mines",
    "effect": "Fuel, freight risk; watch",
-   "source": "Reuters via The Pioneer",
-   "date": "2026-12-27",
-   "url": "https://dailypioneer.com/business/gulf-markets-fall-as-tanker-attacks-saudi-houthi-tensions-weigh"
+   "source": "Reuters via The Express Tribune",
+   "date": "2026-12-28",
+   "url": "https://tribune.com.pk/story/2647794/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz"
   },
   {
    "force": "geopolitics",
@@ -55,21 +55,21 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "Catastrophic fire danger in Vic, SA",
-   "effect": "Grain, road freight at risk",
+   "cause": "Catastrophic fire day in Vic and SA",
+   "effect": "Regional freight delays risk",
    "source": "ABC",
-   "date": "2026-12-28",
-   "url": "https://www.abc.net.au/news/2026-12-28/wild-weather-australia-last-week-of-year/107539940"
+   "date": "2026-12-29",
+   "url": "https://www.abc.net.au/news/2026-12-29/vic-bushfire-survivors-decision-evacuate-catastrophic-fires/107540492"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "US chip export bill awaits signing",
-   "effect": "Tech metals supply at risk",
-   "source": "Reuters via Onmanorama",
-   "date": "2026-12-26",
-   "url": "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html"
+   "cause": "US chip export curbs law from 1 Jan",
+   "effect": "Rare earths risk; watch",
+   "source": "AP via Global News",
+   "date": "2026-12-27",
+   "url": "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/"
   },
   {
    "force": "technology",
