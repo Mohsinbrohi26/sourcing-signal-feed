@@ -1,25 +1,25 @@
 {
- "asOf": "2026-12-27T18:51:09Z",
+ "asOf": "2026-12-28T06:51:38Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Brent eases to US$88 from near US$94",
-   "effect": "Fuel costs may ease; watch",
-   "source": "AP via News4JAX",
-   "date": "2026-12-25",
-   "url": "https://www.news4jax.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+   "cause": "Brent steady near US$88 a barrel",
+   "effect": "Fuel costs steady; watch",
+   "source": "AP via WPXI",
+   "date": "2026-12-28",
+   "url": "https://www.wpxi.com/news/business/asian-shares-us/FXXNGQOVUQ7Y3PGHQLSF3RZ4OU/"
   },
   {
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "Boxing Day sales forecast up 3.6%",
-   "effect": "Below inflation; demand soft",
+   "cause": "Inflation 4.9%; cash rate at 4.85%",
+   "effect": "Finance costs stay high",
    "source": "ABC",
-   "date": "2026-12-26",
-   "url": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548"
+   "date": "2026-12-28",
+   "url": "https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410"
   },
   {
    "force": "geopolitics",
@@ -35,11 +35,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Australia",
-   "cause": "PM: EU trade pact signing early 2027",
-   "effect": "EU import duties may ease",
+   "cause": "Darwin port fight goes to tribunal",
+   "effect": "Port ownership risk; watch",
    "source": "ABC",
-   "date": "2026-12-16",
-   "url": "https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198"
+   "date": "2026-12-28",
+   "url": "https://www.abc.net.au/news/2026-12-28/darwin-port-landbridge-legal-fight-washington-dc-albanese/107540248"
   },
   {
    "force": "climate",
@@ -55,11 +55,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "BOM: cyclone warning near Cooktown",
-   "effect": "Watch far north Qld freight",
+   "cause": "Catastrophic fire danger in Vic, SA",
+   "effect": "Grain, road freight at risk",
    "source": "ABC",
-   "date": "2026-12-27",
-   "url": "https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"
+   "date": "2026-12-28",
+   "url": "https://www.abc.net.au/news/2026-12-28/wild-weather-australia-last-week-of-year/107539940"
   },
   {
    "force": "technology",
@@ -75,11 +75,11 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Bunnings data breach hit 70,000",
-   "effect": "Supplier cyber risk; watch",
+   "cause": "Cash demand up after cyber attacks",
+   "effect": "Payment outage risk; watch",
    "source": "ABC",
-   "date": "2026-12-27",
-   "url": "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558"
+   "date": "2026-12-28",
+   "url": "https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368"
   },
   {
    "force": "regulations",
