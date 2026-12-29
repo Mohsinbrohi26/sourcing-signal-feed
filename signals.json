@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-29T06:51:43Z",
+ "asOf": "2026-12-29T18:51:23Z",
  "items": [
   {
    "force": "economy",
@@ -15,21 +15,21 @@
    "force": "economy",
    "label": "The economy",
    "place": "Australia",
-   "cause": "Inflation 4.9%; cash rate at 4.85%",
-   "effect": "Finance costs stay high",
+   "cause": "A$ near US65c after 8% slide",
+   "effect": "Imports cost more",
    "source": "ABC",
-   "date": "2026-12-28",
-   "url": "https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410"
+   "date": "2026-12-29",
+   "url": "https://www.abc.net.au/news/2026-12-29/weaker-aussie-dollar-travellers-reserve-bank/107468776"
   },
   {
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "US strikes Cuba; Havana cuts ties",
-   "effect": "Trade disruption risk; watch",
+   "cause": "US warns Cuba against retaliation",
+   "effect": "Oil, shipping risk; watch",
    "source": "ABC",
    "date": "2026-12-29",
-   "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
+   "url": "https://www.abc.net.au/news/2026-12-29/why-has-trump-attacked-cuba-with-us-military-fighter-jets/107542258"
   },
   {
    "force": "geopolitics",
@@ -55,31 +55,31 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "Catastrophic fire day in Vic and SA",
-   "effect": "Regional freight delays risk",
+   "cause": "Vic fires ease; 30,000 lose power",
+   "effect": "Regional delays risk; watch",
    "source": "ABC",
    "date": "2026-12-29",
-   "url": "https://www.abc.net.au/news/2026-12-29/vic-bushfire-survivors-decision-evacuate-catastrophic-fires/107540492"
+   "url": "https://www.abc.net.au/news/2026-12-29/close-call-for-victorian-bushfires/107521584"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "China warns of chip curb retaliation",
-   "effect": "Rare earths risk; watch",
-   "source": "AP via PBS NewsHour",
-   "date": "2026-12-28",
-   "url": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world"
+   "cause": "Russia accused of UK grid cyber hit",
+   "effect": "Energy cyber risk; watch",
+   "source": "ABC",
+   "date": "2026-12-29",
+   "url": "https://www.abc.net.au/news/2026-12-29/uk-races-to-defend-from-increasing-cyber-attack-threat/107532358"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Cash demand up after cyber attacks",
-   "effect": "Payment outage risk; watch",
+   "cause": "Woolworths systems not yet restored",
+   "effect": "Grocery supply risk; watch",
    "source": "ABC",
-   "date": "2026-12-28",
-   "url": "https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368"
+   "date": "2026-12-29",
+   "url": "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470"
   },
   {
    "force": "regulations",
