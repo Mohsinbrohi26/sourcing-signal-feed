@@ -1,15 +1,15 @@
 {
- "asOf": "2026-12-28T18:50:45Z",
+ "asOf": "2026-12-29T06:51:43Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Brent steady near US$88 a barrel",
-   "effect": "Fuel costs steady; watch",
-   "source": "AP via WPXI",
-   "date": "2026-12-28",
-   "url": "https://www.wpxi.com/news/business/asian-shares-us/FXXNGQOVUQ7Y3PGHQLSF3RZ4OU/"
+   "cause": "Brent up 1.1% to US$88.98 a barrel",
+   "effect": "Fuel costs may rise; watch",
+   "source": "AP via WRAL",
+   "date": "2026-12-29",
+   "url": "https://www.wral.com/news/ap/8073a-asian-shares-advance-despite-losses-in-u-s-technology-stocks-after-strikes-on-cuba/"
   },
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Iran says 3 more tankers hit mines",
-   "effect": "Fuel, freight risk; watch",
-   "source": "Reuters via The Express Tribune",
-   "date": "2026-12-28",
-   "url": "https://tribune.com.pk/story/2647794/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz"
+   "cause": "US strikes Cuba; Havana cuts ties",
+   "effect": "Trade disruption risk; watch",
+   "source": "ABC",
+   "date": "2026-12-29",
+   "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
   },
   {
    "force": "geopolitics",
@@ -65,11 +65,11 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "US chip export curbs law from 1 Jan",
+   "cause": "China warns of chip curb retaliation",
    "effect": "Rare earths risk; watch",
-   "source": "AP via Global News",
-   "date": "2026-12-27",
-   "url": "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/"
+   "source": "AP via PBS NewsHour",
+   "date": "2026-12-28",
+   "url": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world"
   },
   {
    "force": "technology",
