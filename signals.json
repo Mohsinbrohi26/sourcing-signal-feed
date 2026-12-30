@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-29T18:51:23Z",
+ "asOf": "2026-12-30T06:51:43Z",
  "items": [
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "US warns Cuba against retaliation",
+   "cause": "US, Cuba clash at UN over strikes",
    "effect": "Oil, shipping risk; watch",
    "source": "ABC",
-   "date": "2026-12-29",
-   "url": "https://www.abc.net.au/news/2026-12-29/why-has-trump-attacked-cuba-with-us-military-fighter-jets/107542258"
+   "date": "2026-12-30",
+   "url": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330"
   },
   {
    "force": "geopolitics",
@@ -45,11 +45,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Global",
-   "cause": "Brazil heat worry: soy up 3rd week",
+   "cause": "Brazil heat worry; soy forecast cut",
    "effect": "Oilseed, meal costs may rise",
    "source": "Reuters via Business Recorder",
-   "date": "2026-12-27",
-   "url": "https://www.brecorder.com/news/40455451/soybeans-on-track-for-third-weekly-gain"
+   "date": "2026-12-30",
+   "url": "https://brecorder.com/news/40455997/soybeans-slip-as-cuba-strikes-china-trade-worries-weigh"
   },
   {
    "force": "climate",
@@ -95,11 +95,11 @@
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Australia",
-   "cause": "US panel backs higher lamb tariffs",
-   "effect": "Not final; watch lamb prices",
-   "source": "ABC",
-   "date": "2026-12-24",
-   "url": "https://www.abc.net.au/news/2026-12-24/us-trade-panel-recommends-increasing-tariffs-on-australian-lamb/107534178"
+   "cause": "US: no extra tariff on Aussie beef",
+   "effect": "Beef export access steady",
+   "source": "US Federal Register (USTR) via Justia",
+   "date": "2026-12-28",
+   "url": "https://regulations.justia.com/regulations/fedreg/2026/12/28/2026-26229.html"
   }
  ]
 }
