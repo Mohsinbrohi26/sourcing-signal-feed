@@ -1,15 +1,15 @@
 {
- "asOf": "2026-12-30T18:53:34Z",
+ "asOf": "2026-12-31T06:45:34Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Brent down 1.3% to US$86.05 a barrel",
-   "effect": "Fuel costs may ease; watch",
-   "source": "AP via CP24",
-   "date": "2026-12-30",
-   "url": "https://www.cp24.com/news/money/2026/12/30/world-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-street-lower/"
+   "cause": "Fed minutes flag more US rate rises",
+   "effect": "Weaker A$ risk; watch",
+   "source": "AP via ETV Bharat",
+   "date": "2026-12-31",
+   "url": "https://www.etvbharat.com/en/business/wall-street-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day-enn26123100590"
   },
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "US, Cuba clash at UN over strikes",
-   "effect": "Oil, shipping risk; watch",
-   "source": "ABC",
-   "date": "2026-12-30",
-   "url": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330"
+   "cause": "Houthis strike Riyadh; oil up 2%",
+   "effect": "Fuel, freight cost risk",
+   "source": "Reuters via Business Recorder",
+   "date": "2026-12-31",
+   "url": "https://www.brecorder.com/news/40456155/chicago-soybeans-wheat-and-corn-set-for-annual-gains"
   },
   {
    "force": "geopolitics",
@@ -45,11 +45,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Global",
-   "cause": "Brazil heat worry; soy forecast cut",
-   "effect": "Oilseed, meal costs may rise",
+   "cause": "Rain forecast for Brazil soy areas",
+   "effect": "Soy price pressure may ease",
    "source": "Reuters via Business Recorder",
-   "date": "2026-12-30",
-   "url": "https://brecorder.com/news/40455997/soybeans-slip-as-cuba-strikes-china-trade-worries-weigh"
+   "date": "2026-12-31",
+   "url": "https://www.brecorder.com/news/40456155/chicago-soybeans-wheat-and-corn-set-for-annual-gains"
   },
   {
    "force": "climate",
@@ -75,21 +75,21 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths systems not yet restored",
-   "effect": "Grocery supply risk; watch",
+   "cause": "Woolworths: hack cut sales about $1b",
+   "effect": "Supply gaps easing; watch",
    "source": "ABC",
-   "date": "2026-12-29",
-   "url": "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470"
+   "date": "2026-12-31",
+   "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "China ends US probes; findings held",
+   "cause": "US chip curbs on China start 1 Jan",
    "effect": "Trade tension risk; watch",
-   "source": "Reuters via Freedom 96.9",
-   "date": "2026-12-27",
-   "url": "https://www.freedom969.com/business/china-completes-us-trade-barrier-probes-holds-back-findings"
+   "source": "AP via ETV Bharat",
+   "date": "2026-12-31",
+   "url": "https://www.etvbharat.com/en/business/wall-street-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day-enn26123100590"
   },
   {
    "force": "regulations",
