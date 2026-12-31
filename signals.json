@@ -1,15 +1,15 @@
 {
- "asOf": "2026-12-31T06:45:34Z",
+ "asOf": "2026-12-31T18:51:07Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Fed minutes flag more US rate rises",
-   "effect": "Weaker A$ risk; watch",
-   "source": "AP via ETV Bharat",
+   "cause": "Brent oil up about 45% over 2026",
+   "effect": "Fuel, freight costs higher",
+   "source": "Euronews, with AFP",
    "date": "2026-12-31",
-   "url": "https://www.etvbharat.com/en/business/wall-street-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day-enn26123100590"
+   "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-4-as-crude-heads-for-biggest-annual-gain-in-five-years"
   },
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Houthis strike Riyadh; oil up 2%",
+   "cause": "Tanker hit at Saudi Red Sea refinery",
    "effect": "Fuel, freight cost risk",
-   "source": "Reuters via Business Recorder",
+   "source": "Euronews, with AFP",
    "date": "2026-12-31",
-   "url": "https://www.brecorder.com/news/40456155/chicago-soybeans-wheat-and-corn-set-for-annual-gains"
+   "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-4-as-crude-heads-for-biggest-annual-gain-in-five-years"
   },
   {
    "force": "geopolitics",
@@ -55,11 +55,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "Severe storms forecast for NSW, Qld",
-   "effect": "Freight delay risk; watch",
-   "source": "ABC",
+   "cause": "BoM watching Gulf low; cyclone risk",
+   "effect": "Nth Qld freight risk; watch",
+   "source": "Bureau of Meteorology",
    "date": "2026-12-31",
-   "url": "https://www.abc.net.au/news/2026-12-31/new-years-eve-weather-first-day-of-2027-forecast/107542244"
+   "url": "https://www.bom.gov.au/video/national-weather-forecast-a-settled-start-to-2027-for-australia"
   },
   {
    "force": "technology",
