@@ -1,15 +1,15 @@
 {
- "asOf": "2026-12-31T18:51:07Z",
+ "asOf": "2027-01-01T06:51:40Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Brent oil up about 45% over 2026",
-   "effect": "Fuel, freight costs higher",
-   "source": "Euronews, with AFP",
-   "date": "2026-12-31",
-   "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-4-as-crude-heads-for-biggest-annual-gain-in-five-years"
+   "cause": "Brent jumps 7% to about US$90",
+   "effect": "Fuel, freight costs may rise",
+   "source": "Reuters via Business Recorder",
+   "date": "2027-01-01",
+   "url": "https://www.brecorder.com/news/40456272/oil-prices-surge-7pc"
   },
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Tanker hit at Saudi Red Sea refinery",
-   "effect": "Fuel, freight cost risk",
-   "source": "Euronews, with AFP",
-   "date": "2026-12-31",
-   "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-4-as-crude-heads-for-biggest-annual-gain-in-five-years"
+   "cause": "Iran says it is ready for war again",
+   "effect": "Oil, shipping risk; watch",
+   "source": "ABC, with Reuters",
+   "date": "2027-01-01",
+   "url": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990"
   },
   {
    "force": "geopolitics",
@@ -55,11 +55,11 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "BoM watching Gulf low; cyclone risk",
+   "cause": "BoM: moderate cyclone chance in Gulf",
    "effect": "Nth Qld freight risk; watch",
-   "source": "Bureau of Meteorology",
-   "date": "2026-12-31",
-   "url": "https://www.bom.gov.au/video/national-weather-forecast-a-settled-start-to-2027-for-australia"
+   "source": "ABC",
+   "date": "2027-01-01",
+   "url": "https://www.abc.net.au/news/2027-01-01/nt-bom-tropical-low-moderate-chance-cyclone/107549724"
   },
   {
    "force": "technology",
@@ -75,31 +75,31 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Woolworths: hack cut sales about $1b",
-   "effect": "Supply gaps easing; watch",
+   "cause": "Smiggle, Peter Alexander data taken",
+   "effect": "Retail cyber risk; watch",
    "source": "ABC",
-   "date": "2026-12-31",
-   "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270"
+   "date": "2027-01-01",
+   "url": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "US chip curbs on China start 1 Jan",
-   "effect": "Trade tension risk; watch",
-   "source": "AP via ETV Bharat",
+   "cause": "US 15% refined copper tariff starts",
+   "effect": "Copper costs may rise",
+   "source": "Axios",
    "date": "2026-12-31",
-   "url": "https://www.etvbharat.com/en/business/wall-street-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day-enn26123100590"
+   "url": "https://www.axios.com/2026/12/31/trump-tariff-copper-ai"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Australia",
-   "cause": "US: no extra tariff on Aussie beef",
-   "effect": "Beef export access steady",
-   "source": "US Federal Register (USTR) via Justia",
-   "date": "2026-12-28",
-   "url": "https://regulations.justia.com/regulations/fedreg/2026/12/28/2026-26229.html"
+   "cause": "Sheep, goat e-tags mandatory 1 Jan",
+   "effect": "Producer costs may rise",
+   "source": "ABC",
+   "date": "2027-01-01",
+   "url": "https://www.abc.net.au/news/2027-01-01/mandatory-e-tagging-for-sheep-and-goats-in-australia-from-jan-1/107542692"
   }
  ]
 }
