@@ -1,15 +1,15 @@
 {
- "asOf": "2027-01-01T06:51:40Z",
+ "asOf": "2027-01-01T18:50:54Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Brent jumps 7% to about US$90",
+   "cause": "Brent ends 2026 up 48% at US$90",
    "effect": "Fuel, freight costs may rise",
-   "source": "Reuters via Business Recorder",
+   "source": "The National",
    "date": "2027-01-01",
-   "url": "https://www.brecorder.com/news/40456272/oil-prices-surge-7pc"
+   "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/"
   },
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Iran says it is ready for war again",
-   "effect": "Oil, shipping risk; watch",
-   "source": "ABC, with Reuters",
+   "cause": "Hormuz traffic 75% below pre-war",
+   "effect": "Oil, freight risk; watch",
+   "source": "Gulf News, citing UKMTO",
    "date": "2027-01-01",
-   "url": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990"
+   "url": "https://gulfnews.com/world/mena/strait-of-hormuz-shipping-traffic-remains-75-below-pre-conflict-levels-1.500802656"
   },
   {
    "force": "geopolitics",
@@ -65,21 +65,21 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Global",
-   "cause": "Google says Gemini AI code stolen",
+   "cause": "Italian utility hit by AI-aided hack",
    "effect": "Supplier cyber risk; watch",
-   "source": "ABC",
-   "date": "2026-12-30",
-   "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
+   "source": "Reuters via WNCY",
+   "date": "2027-01-01",
+   "url": "https://wncy.com/2027/01/01/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack/"
   },
   {
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Smiggle, Peter Alexander data taken",
+   "cause": "Chemist Warehouse hack shuts website",
    "effect": "Retail cyber risk; watch",
-   "source": "ABC",
+   "source": "AAP via Yahoo News Australia",
    "date": "2027-01-01",
-   "url": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748"
+   "url": "https://au.news.yahoo.com/chemist-warehouse-shuts-down-website-071241306.html"
   },
   {
    "force": "regulations",
