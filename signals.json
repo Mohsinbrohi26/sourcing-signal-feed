@@ -1,15 +1,15 @@
 {
- "asOf": "2027-01-01T18:50:54Z",
+ "asOf": "2027-01-02T00:35:18Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Brent ends 2026 up 48% at US$90",
+   "cause": "Brent jumps 7% to US$90 on Iran risk",
    "effect": "Fuel, freight costs may rise",
-   "source": "The National",
+   "source": "Reuters via Business Recorder",
    "date": "2027-01-01",
-   "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/"
+   "url": "https://www.brecorder.com/news/40456272/oil-prices-surge-7pc"
   },
   {
    "force": "economy",
@@ -45,21 +45,21 @@
    "force": "climate",
    "label": "Climate change",
    "place": "Global",
-   "cause": "Rain forecast for Brazil soy areas",
-   "effect": "Soy price pressure may ease",
+   "cause": "Palm oil up 19% in 2026 on El Nino",
+   "effect": "Food oil costs may rise",
    "source": "Reuters via Business Recorder",
    "date": "2026-12-31",
-   "url": "https://www.brecorder.com/news/40456155/chicago-soybeans-wheat-and-corn-set-for-annual-gains"
+   "url": "https://brecorder.com/news/40456180/palm-posts-annual-gain-on-el-nino-risks-tighter-supply-outlook"
   },
   {
    "force": "climate",
    "label": "Climate change",
    "place": "Australia",
-   "cause": "BoM: moderate cyclone chance in Gulf",
-   "effect": "Nth Qld freight risk; watch",
+   "cause": "BoM: Gulf low may be cyclone Sunday",
+   "effect": "Nth Qld flood risk; watch",
    "source": "ABC",
-   "date": "2027-01-01",
-   "url": "https://www.abc.net.au/news/2027-01-01/nt-bom-tropical-low-moderate-chance-cyclone/107549724"
+   "date": "2027-01-02",
+   "url": "https://www.abc.net.au/news/2027-01-02/two-potential-lows-forming-either-side-qld-cape-york/107549636"
   },
   {
    "force": "technology",
