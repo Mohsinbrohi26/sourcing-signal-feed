@@ -26,7 +26,7 @@ Each line has:
 ## Rules for every refresh (the editor's standing instructions)
 
 1. **Read before you write.** Every cause must come from a page opened and read during this refresh. Nothing from memory. No invented figures.
-2. **Credible sources only.** Official bodies first (RBA, ABS, ABARES, Bureau of Meteorology, DAFF, DFAT, ASD, ACCC, US Federal Reserve, NOAA, IEA, WTO, FAO, IMF), then established news organisations (Reuters, AP, ABC, AFR, Bloomberg, Financial Times, The Guardian, Nikkei) and recognised trade press (Grain Central, Lloyd's List, Argus, S&P Global). No blogs, forums, press-release mills or anonymous sites.
+2. **Credible sources only.** Official bodies first (RBA, ABS, ABARES, Bureau of Meteorology, DAFF, DFAT, ASD, ACCC, US Federal Reserve, NOAA, IEA, WTO, FAO, IMF), then established news organisations (Reuters, AP, ABC, AFR, Bloomberg, Financial Times, The Guardian, Nikkei; Al Jazeera for Middle East news) and recognised trade press (Grain Central, Lloyd's List, Argus, S&P Global). No blogs, forums, press-release mills or anonymous sites.
 3. **Fresh.** Prefer items published in the last 3 days; nothing older than 14 days unless no newer credible item exists for that slot, in which case keep the previous line unchanged.
 4. **Relevant to sourcing.** The line must matter to someone buying or selling ingredients, packaging, energy, metals or freight into or out of Australia.
 5. **Effect is measured, not dramatic.** Say what it means for costs or supply in plain words. Where the link is likely rather than certain, use "watch", "risk" or "may". No advice to buy or sell securities. No forecasts presented as fact.
