@@ -1,15 +1,15 @@
 {
- "asOf": "2027-01-02T00:35:18Z",
+ "asOf": "2027-01-02T06:51:07Z",
  "items": [
   {
    "force": "economy",
    "label": "The economy",
    "place": "Global",
-   "cause": "Brent jumps 7% to US$90 on Iran risk",
+   "cause": "Brent US$90 before new Iran strikes",
    "effect": "Fuel, freight costs may rise",
-   "source": "Reuters via Business Recorder",
+   "source": "Reuters via WNCY",
    "date": "2027-01-01",
-   "url": "https://www.brecorder.com/news/40456272/oil-prices-surge-7pc"
+   "url": "https://wncy.com/2027/01/01/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/"
   },
   {
    "force": "economy",
@@ -25,11 +25,11 @@
    "force": "geopolitics",
    "label": "Geopolitics",
    "place": "Global",
-   "cause": "Hormuz traffic 75% below pre-war",
-   "effect": "Oil, freight risk; watch",
-   "source": "Gulf News, citing UKMTO",
-   "date": "2027-01-01",
-   "url": "https://gulfnews.com/world/mena/strait-of-hormuz-shipping-traffic-remains-75-below-pre-conflict-levels-1.500802656"
+   "cause": "US, Israel launch new Iran strikes",
+   "effect": "Oil, shipping risk; watch",
+   "source": "ABC",
+   "date": "2027-01-02",
+   "url": "https://abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
   },
   {
    "force": "geopolitics",
@@ -75,21 +75,21 @@
    "force": "technology",
    "label": "Technology and cyber risk",
    "place": "Australia",
-   "cause": "Chemist Warehouse hack shuts website",
+   "cause": "Chemist Warehouse hack hits 4300",
    "effect": "Retail cyber risk; watch",
-   "source": "AAP via Yahoo News Australia",
-   "date": "2027-01-01",
-   "url": "https://au.news.yahoo.com/chemist-warehouse-shuts-down-website-071241306.html"
+   "source": "SBS News",
+   "date": "2027-01-02",
+   "url": "https://www.sbs.com.au/news/podcast-episode/chemist-warehouse-data-breach-affects-thousands-news-bulletin-2-january-2027/3ygptb4uv"
   },
   {
    "force": "regulations",
    "label": "Regulations and trade",
    "place": "Global",
-   "cause": "US 15% refined copper tariff starts",
-   "effect": "Copper costs may rise",
-   "source": "Axios",
-   "date": "2026-12-31",
-   "url": "https://www.axios.com/2026/12/31/trump-tariff-copper-ai"
+   "cause": "China warns on US chip export curbs",
+   "effect": "Rare earths risk; watch",
+   "source": "Reuters via Yahoo Finance",
+   "date": "2027-01-01",
+   "url": "https://ca.finance.yahoo.com/news/us-chip-curbs-china-set-143115436.html"
   },
   {
    "force": "regulations",
